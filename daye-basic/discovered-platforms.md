@@ -55,11 +55,23 @@ This file tracks all platforms discovered across batches to avoid duplicates.
 | 15 | LLMGraph | llmgraph.ai | 2026-08-24（边缘：首页明示 Claude Sonnet 4.5 + Claude Haiku 4.5 平台托管，注册送 free model credits 无卡；⚠️ 免费额度金额全站未公示、pricing FAQ 自相矛盾（标题"Do I need a credit card to start? Yes"正文却说 no card required）、无免费档（最低 Hobby $40/月+$5/席）；Katabarwa Labs Inc./特拉华+西雅图/2026 年成立、第三方零评价→中高风险） |
 | 15 | JetBrains AI Free | jetbrains.com | 2026-08-24（边缘：AI Free 档含 limited cloud quota 且 Anthropic 为官方列名 provider、buy 页矩阵有"Claude Agent"行；⚠️ 两处官方页直接矛盾——ai-service-license 称"one-time, non-renewable limited quota"，ai-ides-faq 称"included quota resets every 30 days"；需先持合格 IDE 授权（IntelliJ IDEA CE / PyCharm CE 明确排除）→注册 Hard；另有地区白名单限制；supported-llms 文档 404 无法确认具体 Claude 型号；JetBrains s.r.o./布拉格/2000 年/2000+ 员工→低风险） |
 | 15 | VoltageGPU | voltagegpu.com | 2026-08-24（边缘：api.voltagegpu.com/v1/models 确认 GLM-5.2-TEE $2.3125/$7.3075 与 Kimi-K3-TEE $5.55/$27.75 全部 confidential_compute；⚠️ 无条件免费额度仅覆盖 Qwen3-32B-TEE（3 条匿名+50 条/月），能覆盖 GLM/Kimi 的 $5 额度需推荐码，且官方 /pricing JSON-LD 自认"There's no unconditional free trial"→注册难度 Hard；VOLTAGE EI/SIREN 943 808 824 00016/法国 Solaize/2025 年→中风险） |
-| 18 | GreenPT | greenpt.ai | 2026-08-26（荷兰乌得勒支 GreenPT B.V.，2025 年成立，CEO Robert Keus、CTO Cas Burggraaf，EU 数据中心/100% 可再生能源/AIC4NL 成员；官方"every new account starts with a 14-day free trial, no credit card required"（含 API 语境，见 use-greenpt-in-claude-code 页），API-only 订阅档 Free，docs 订阅页"Every plan includes a 14-day free trial"；⚠️ €5 API credits 仅第三方(felloai)提及未见官方原文、"no card"与注册流"tiny test charge"措辞矛盾→注册 Moderate；托管 glm-5.2 €1.10/€4.40 + kimi-k3 €3.30/€16.50（无 Claude，纯 open-weight）→风险 Low-Medium） |
-| 18 | FastRouter | fastrouter.ai | 2026-08-26（注册即赠"Millions of tokens"免费 credits、官网明示"No credit card required"，Starter"Free forever"档（1 BYOK key/1M 请求每月），$0 模型加价；目录实测含 kimi-k3 + claude-fable-5/opus-5/sonnet-5（GLM 最高 glm-5/5.1 无 5.2）；⚠️ ToS 免费 trial credits 30 天过期、:free 路由需付费余额>$1、ToS 实体"Ai.tech Ltd"注册地未披露、团队印度(Hyderabad)为主→中风险） |
 | 18 | AIWave | aiwave.live | 2026-08-26（⭐本批最强：模型目录 aiwave.live/models 确认 GLM-5/5.1/4-Flash + Kimi K2 托管，blog 覆盖 Kimi K2.5/K2.6/K3 与 DeepSeek V4；FAQ 官方原文"register with email, and get $0.20 starter credit. Your API key is available immediately"；⚠️ 免费额度三处口径不一——FAQ $0.20 vs changelog 横幅"Get $1 starter credits" vs PH/Reddit 宣传 $5，付费最低充值 $5；beta 上线 2026-06-01、网站 06-23（窗口内），域 2026-06-07 注册（RDAP）；全英文站、API 新加坡区、Visa/MC/Amex/PayPal/Apple/Google Pay 无中国支付、邮箱/GitHub/Discord 注册无 KYC→注册 Easy；ToS 受香港法律管辖且支付伙伴仅名"Waffo Pancake"（HK PSP）、无法律实体具名、约 226 篇 SEO 风格博客、与多家 AIWave 公司撞名→风险 Medium–High） |
 | 18 | ChinaAPI | chinaapi.ai | 2026-08-26（目录确认 GLM-5.2/5.1 + Kimi k2.7/k2.6 + Qwen3.7-max/plus/flash + DeepSeek-v4 + Seedream/Seedance/Hailuo/Kling 图像视频；官方首页"Register free ... receive $2 API credit"—guides 页又写 $1（口径不一）；ToS 2026-07-13 确认"new accounts may receive promotional trial Credits"；域 2026-06-16 注册；全英文+9 语言 locale（ja/ko/th/vi/ru/id/pt-br/es/fr）、/zh 404；充值走 redemption code（邮件/Telegram/WhatsApp 购买）+  dashboard 钱包兑换，在线卡支付未开放，无中国支付方式；实体 ApexNodes (Hong Kong) Limited 于 ToS+隐私政策具名→风险 Medium；注册 Easy（邮箱即得 $2 credit）） |
 | 18 | ChinaModelAPI | chinamodelapi.com | 2026-08-26（边缘：首页标题列 Qwen3.8/DeepSeek-V4/GLM-5.3 旗舰（2026-08-14 发布）+ Kimi K3，生产 ID glm-5.2/glm-5.1 $1.40/$4.40 每 1M；唯一免费福利为 waitlist 门槛的免费 trial tokens（"Join our waitlist for exclusive early access, founding-member pricing, and free trial tokens"）且非自助发放；付费 Starter $9.9/Pro $99/Business $999/Enterprise $9,999 为一次性购买（30%/50% token bonus 属充值匹配非免费）；支付 USDT/USD1 无卡（"no credit card required"）；域 2026-05-06 注册（Realtime Register B.V.，略早于窗口但 presale 活动 7 月起在窗口内）→注册 Hard（waitlist）；无实体/创始人可查、自述与 Zhipu/DeepSeek/Moonshot 无官方关联→风险 High） |
+| 18 | Virtuals EconomyOS | os.virtuals.io | 2026-08-26（live compute.virtuals.io/v1/models 64 模型含 Claude Opus 5/Fable 5/Opus 4.8、GLM-5.3/5.2、Kimi K3；免费周度 builder credits $200–$2,000（按 GitHub 仓库星级分 4 档），GitHub OAuth 自动或手动审批，无卡/KYC；Virtuals Pte. Ltd./新加坡/2021 年 PathDAO 转型/$16M seed→低风险，但需合格公共 repo 的注册门槛为 Moderate-Hard） |
+| 18 | Claudexia | claudexia.tech | 2026-08-26（EDGE：托管 Claude Opus 4.8/Sonnet 4.6/Haiku 4.5 proxy-to-Anthropic；$1 免费余额（加入 Telegram 即到账），Email/Telegram 秒注册、无 KYC；⚠️ 仅 $1→小额度、运营方匿名、CIS/俄罗斯市场定位伴制裁风险、YooKassa/CryptoCloud 支付→中高风险） |
+
+## Provisional Platforms
+
+| Batch | Platform Name | URL | Date Evaluated | Provisional Reason |
+|-------|---------------|-----|----------------|--------------------|
+| 18 | GreenPT | greenpt.ai | 2026-08-26 | 模型与试用过门：14 天 API trial、GLM-5.2/Kimi K3；但“no card”与 tiny test charge 文案冲突，充值 checkout/payment-method allowlist 未公开，支付零容忍下暂不正式收录。 |
+| 18 | FastRouter | fastrouter.ai | 2026-08-26 | Claude/Kimi K3 与注册 credits 有官方证据；但充值支付品牌/allowlist 未公开，且 `:free` 路由另要求余额 >$1，暂列 Provisional。 |
+| 18 | DocsBot | docsbot.ai | 2026-08-26 | 100 AI credits/月可覆盖 Claude、无需初始绑卡；但付费 checkout/payment-method allowlist 未公开，无法明确排除中国支付轨道。 |
+| 18 | Browserbase | browserbase.com | 2026-08-26 | Free 计划含 $5 model tokens 且 Model Gateway 托管 Claude；但 $5 是否重置、充值方式与 payment-method allowlist 未公开。 |
+| 18 | Letta | letta.com | 2026-08-26 | Free 档有 Letta Auto 配额且平台支持 Claude，但官方未证明免费池实际路由到 Claude；公开免费路径又主要强调 BYOK，Gate 2 尚未闭环。 |
+| 18 | TalkBerry | talkberry.ai | 2026-08-26 | 7 天无卡试用与托管 Claude Sonnet 4 有页面证据；但消费产品的付费 checkout/payment-method allowlist 与运营实体均不透明。 |
+| 19 | Agentuity AI Gateway | agentuity.com | 2026-08-26 | 模型与免费硬门已过：$5 starter credits 无卡，managed Anthropic gateway，docs 列 `claude-sonnet-4-5`/`claude-haiku-4-5`，公司透明且 $4M seed；但公开页面未披露充值 checkout/payment-method allowlist，无法明确排除 Alipay/WeChat Pay/UnionPay，暂不进入正式发现表。 |
 
 ## Excluded Platforms
 
@@ -114,7 +126,7 @@ This file tracks all platforms discovered across batches to avoid duplicates.
 | Anthropic 官方 $5 | console.anthropic.com | 官方渠道，非聚合/中转平台（Baseline，已在 Batch 4 排除） |
 | Concentrate.ai | concentrate.ai | Gate 2 失败：本批 Gate 1 证据最强（无鉴权 api.concentrate.ai/v1/models 返回 176 模型含 claude-opus-5/fable-5/opus-4-8/sonnet-5+glm-5.3/5.2+kimi-k3），但 pricing 页原文"Sign up, add a payment method, and start making requests"——"free"仅指零平台费/零信用卡手续费（对标 OpenRouter 约 3%+3%），无任何注册赠金/试用额度/日配额，首调前必须绑卡。CTA 按钮"Start free"属误导措辞。$5.1M pre-seed（True Ventures/RRE 联合领投）、SOC 2 Type II、创始人 Ari Jacoby/Todd Lieberman 实名→低风险，若日后推出赠金值得复核 |
 | VibeMaestro | vibemaestro.app | Gate 2 失败：status 页 Model Benchmark Board 确认 Claude Sonnet 5/Opus 5/Opus 4.8/Fable 5 与 GLM 5.2、Kimi K2.7-Code 均 operational（Gate 1 过），但官方 FAQ 明示免费档实际模型为 GPT-OSS 20B（"Capy on the top-benchmarked free coding model (currently GPT-OSS 20B)"），Claude 全线属 Paid/Premium 档、需"earn or purchase"（社区阶梯或付费）——免费额度不覆盖目标模型，命中 Gate 2 排除项。另 Discord 强制入群才能登录、运营方"Indica Independent Media"无实体/团队/融资可查→高风险 |
-| Helyx AI | helyxai.space | Gate 1 无法验证：横幅称"Kimi k3 is now available FREE for limited time"，但 /models 返回 403、/v1/models 404、/api/models 500，且自家 docs 只说"Integrate top-tier open-weight models"、代码示例全为 Llama 4/Mistral/Qwen/DeepSeek/gpt-oss-120b，无任何 Claude/GLM/Kimi。免费额度自相矛盾 20 倍（pricing 页"2,000,000+ free daily tokens"vs docs 与报错文案"100,000 tokens daily"/"100k daily free token limit"），且 Free 档措辞为"standard models"、Terms §3 暗示 premium 模型不含在免费额度内。运营方无实体可查、ToS 生效日 2026-08-10、条款"strictly non-refundable under any circumstances"→高风险，违反"Every platform must be verified"标准不予收录 |
+| Helyx AI | helyxai.space | Gate 1 无法验证：横幅称"Kimi k3 is now available FREE for limited time"，但 /models 返回 403、/v1/models 404、/api/models 500，且自家 docs 只说"Integrate top-tier open-weight models"、代码示例全为 Llama 4/Mistral/Qwen/DeepSeek/gpt-oss-120b，无任何 Claude/GLM/Kimi。免费额度自相矛盾 20 倍（pricing 页"2,000,000+ free daily tokens"vs docs 与报错文案"100,000 tokens daily"/"100k daily free token limit"），且 Free 档措辞为"standard models"、Terms §3 暗示 premium 模型不含在免费额度内。运营方无实体可查、ToS 生效日 2026-08-10、条款"strictly non-refundable under any circumstances"→高风险；社区目录亦承认未公布精确 credits/token/daily/monthly quota，违反"Every platform must be verified"标准不予收录 |
 | UomiRouter | uomi.ai | Gate 1 无法验证：/v1/models、/api/models、/api/v1/models、/api/pricing 全部返回 Next.js 空壳或 404，应用 auth 墙 + noindex，GLM 支持仅见于自家营销文案（"Run Qwen, DeepSeek, GLM and Gemma..."）无目录佐证。免费额度自相矛盾（博客两处"$0.50 of free credit, no card"vs 首页 snippet"$0.10 on sign-up + $0.10 after email verification"）。首页首屏即"LIVE NOW CA: 0x3628...TRADE NOW ON UNISWAP"、docs 停更一年、无实体/团队/融资/口碑——典型 token-first 匿名项目→高风险 |
 | DigitalOcean Inference (Gradient AI) | digitalocean.com | 命中约束 4（主流平台）：按 SKILL.md"不确定是否过于主流时倾向排除并记入过滤日志"处理，不作为"发现"收录。事实已核验留档作基准——官方文档（last_updated 2026-08-21）明示 Inference 托管 Anthropic Claude、Moonshot AI Kimi、Z.ai GLM 且"Serverless inference is billed by DigitalOcean"（非 BYOK），定价与 Anthropic 官方一致（Opus 5 $5/$25、Sonnet 5 $2/$10、Fable 5 $10/$50，官方称"Prices align with each provider's published rates"）。⚠️ 重要纠偏：官方文档实际写的是"$5 signup credit... expire 90 days after signup"，广为流传的"$200/60 天"在任何官方文档或条款页均查不到，属推荐/促销渠道说法，不予采信。绑卡为使用前置条件。DigitalOcean Holdings（NYSE: DOCN）→低风险 |
 | EU Router | eurouter.ai | Gate 2 失败：Claude 目录为本批最全（live /v1/models 含 claude-opus-5/opus-4-8/4-7/4-6、sonnet-5/4-6、glm-5.2、kimi-k3/k2.6/k2.5，多经 AWS Bedrock + 欧洲 provider），但 €0/月 Free 档仅为平台接入（15% 加价 + Pay for what you use），docs 明示"Credits — Prepaid balance used to pay for AI tokens"且"A minimum balance of €0.10 is required to make requests"，FAQ 对"Is there a free trial?"仅答"validate API compatibility and compliance features"——无任何免费推理额度。EUrouter B.V./KVK 42054357/阿姆斯特丹，值得持账号复核 dashboard |
@@ -166,7 +178,19 @@ This file tracks all platforms discovered across batches to avoid duplicates.
 | Nebul / Lyceum Technology / IONOS AI Model Hub | nebul.com / lyceum.technology / ionos.com | 未验证：三者均以 EU Router 上游 provider 身份出现，但 Nebul 自站为企业销售制无免费档、api.lyceum.technology/v1/models 返回 {"detail":"Not Found"}、IONOS 端点 401 无法枚举目录 |
 | CloudFerro / Krutrim / E2E Networks / Float16 / Siam.ai / FPT Cloud / Maritaca / Magalu Cloud | - | Gate 1 未成立：Maritaca 仅自研 Sabiá 系列（R$20 赠金），Krutrim（₹10,000）与 E2E（₹2,000）赠金为 GPU/云额度非目标模型推理，Magalu 无此类模型 API |
 | Simstudio.ai | simstudio.ai | 与已排除 sim.ai 为同一产品，且 TLS 证书错误（no alternative certificate subject name matches） |
-| Helyx AI（重复来源） | helyxai.space | Lane C 亦独立触达并弃用：社区目录自认"the website does not currently publish exact details such as the number of free credits, token limits, daily or monthly usage quotas" |
+| Clawy AI Gateway | clawy.uk | Batch 18/19 复核后命中约束 1：虽然 keyless gateway 宣称前 5 次 Claude Opus 调用免费，但父站存在可访问的 `/zh/which-claude-model.html` 中文本地化页面；同时运营方匿名、无法律实体，正式排除。 |
+| Agnic | agnic.ai | Batch 19 暂排除：live `/v1/models` 确认 Claude Opus 5/Sonnet 5/Fable 5 等且 quickstart 宣称邮箱注册自动获得 $5 credits，但示例余额明确标注 `network: base-sepolia`；未实测证明可扣生产网 Claude，免费权益真实性作不利解释 |
+| KimiK3.online | kimik3.online | Batch 19 约束 1 + 高风险：500 注册 credits + 每日 50 credits 与 `kimi-k3` OpenAI-compatible API 表面过双门，但官方 JSON-LD 明示 `inLanguage:["en","zh"]` / Chinese；Luluisland studio 无法律实体、创始人、融资可查，Moonshot-only 与隐私政策可能转 OpenRouter 的上游描述互相矛盾 |
+| CLAILA | claila.com | Batch 19 类型/摩擦边缘排除：Pro 7 天免费试用确认覆盖 Claude Fable 5/Opus 4.8/Sonnet 5，但进入 Stripe Checkout、条款要求 valid payment method 且自动续费 $9.90/月；永久免费 10 credits/day 只覆盖 1 basic model，不覆盖 Claude；消费聊天产品非开发者 API 中转 |
+| TestSprite | testsprite.com | Batch 19 命中约束 1：Free 档 150 credits/月、无卡，模型栏列 Claude Sonnet 4.6 (or similar)，但官方 language selector 与 `/use-cases/zh-Hant/` 提供简繁中文本地化；另有“or similar”替换模型的不确定性 |
+| Easy-Peasy.AI | easy-peasy.ai | Batch 19 命中约束 1：Free 档 1,000 words、无卡，model multipliers 列 Claude Haiku/Sonnet/Opus、GLM-5.2、Kimi K3，但 `/zh` 与 `/zh/pricing` 为完整中文站；旧“Claude 3 Haiku unlimited”脚注还与当前 0.25x multiplier 冲突 |
+| ApiFlux | apiflux.ai | Batch 19 命中约束 1：$1 注册 credits + Claude Opus 5 表面过双门，但官方 HTTP Link 直接暴露 `/zh-CN` 与 `/zh-TW` 本地化 |
+| TokenBay | tokenbay.com | Batch 19 证据不足：500 signup credits、GLM-5.2 与 Claude/Kimi 目录有官方索引线索，但积分价值/到期/是否覆盖目标模型、法律实体、司法辖区、支付处理商均未公开，另有上海关联人员线索且全站受 Cloudflare 403，风险 High |
+| BlockRun / ClawRouter | blockrun.ai | Batch 19 Gate 1 实测失败：页面宣称 `nvidia/glm-4.7` 免费且免 key/钱包，但无鉴权 POST 虽 HTTP 200，实际返回模型为 `nvidia/nemotron-3-super-120b`，与请求 GLM 不符 |
+| ATXP 新域名 | atxp.ai / atxp.email | Batch 19 严格去重排除：`atxp.ai` 明示 “for Humans atxp.chat”，且两者均由 Circuit & Chisel 运营；与既有黑名单 `atxp.chat` 为同一产品，改域名不重新收录 |
+| Juma / Team-GPT | team-gpt.com / juma.ai | Batch 19 严格去重排除：`team-gpt.com` 实际重定向到已在避让清单的 `juma.ai`；300 credits 与全模型含 Claude 的免费证据不改变同产品碰撞判定 |
+| TalkAI | talkai.info | Batch 19 无法实时验证：搜索索引称 Claude 3 Haiku 免费免注册，但全部官方请求被 Cloudflare challenge 挡住，不能完成当前模型与免费权益复核 |
+| AI-Chat.dk | ai-chat.dk | Batch 19 同产品后端碰撞：源码明确 `Powered by Claude & OpenAI · Gratis via Puter` 并调用 `puter.ai.chat`；`puter.com` 已在避让表，不是独立托管平台 |
 | Nexotao | nexotao.com | Gate 2 失败：印尼中转（Claude Opus 4.8 + DeepSeek-V4-Pro），但作者原文自认"No free credits. New accounts start at zero"，IDR/QRIS 充值（Rp10,000 起）纯付费制；Claude/GLM/Kimi 目录经模型页核实 |
 | Core42 Compass | core42.ai | Gate 2 失败：阿联酋 G42 旗下，Claude Sonnet 4/4.6、Opus 4.6/4.8 目录真实，但开发者 playground 免费仅限开源模型（Llama-3.3 70B/JAIS30B），无任何免费 Claude 额度 |
 | Yotta Shakti Studio / Shakti Cloud | shakticloud.ai / yotta.com | Gate 1 失败：印度 Hiranandani 集团，₹10,000 免费额度（30 天、企业邮箱+KYC、免卡，CNBC-TV18/ET 报道）属实，但官方文档目录（docs.shaktistudio.ai llms.txt + /ai-endpoint/）仅 NVIDIA NIM 开源模型（Gemma/Qwen/DeepSeek/Llama/Flux/Whisper），无 Claude/GLM/Kimi——LinkedIn 声称的"Kimi-K3/GLM-5.2 token factory"在文档中查无实据 |
@@ -201,6 +225,35 @@ This file tracks all platforms discovered across batches to avoid duplicates.
 | Aion Labs | aionlabs.ai | Gate 1 失败：/api/v1/models 仅 aion-labs/aion-2.0（自研 DeepSeek V3.2 角色扮演变体），无任何 Claude/GLM/Kimi；"Request Access" 门槛 |
 | OpenBox 中转条目（micu/sssaicode/packy/omniakey/kapibala/cctq/bytecat 等） | micuapi.ai / sssaicode.com / packyapi.com / omniakey.com / kapibala.asia / cctq.ai / bytecatcode.org / ... | 命中约束 1：新目录站 openbox-nav.pages.dev（Morningstar202604/OpenBox, created 2026-08-25，280+ 免费 AI 资源）中 relays 类目条目几乎全为中文付费中转站（「老牌高缓存口碑中转」「新站 oneman 中转」「New API 架构」「协议逆向方案」）→ 逐条排除，目录仅作线索源使用 |
 | ChinaAPI 镜像/近似域名 | chinaiapi.com / chinaapi-ru.com / chianapi.com | 去重留档：chinaiapi.com 301 至主站、chinaapi-ru.com 俄语镜像、chianapi.com 不可达——同一产品域名变体，避免后续批次重复发现 |
+| Anything / create.xyz | create.xyz | 命中黑名单别名：产品已改名 "Anything"，站点内 11 处引用 anything.com（黑名单第 113 行已有），同产品换名排除；Free 计划 3,000 credits 属实但按约束直接弃 |
+| Tempo | tempo.new | Gate 2 失败（免费额度不覆盖目标模型）：Free 档 30 prompts/月（限 5/日），docs 明示免费默认模型为 GPT-5.4-mini，Claude/Codex 需付费计划或 BYOK key |
+| Mastra | mastra.ai | Gate 2 失败（非平台托管）：Starter Free 仅 observability 事件/CPU 时长，模型全 BYOK |
+| n8n | n8n.io | Gate 2 失败：Cloud 无免费档（€20/月起），自托管免费但模型 BYOK；"n8n-hosted AI" 为付费 |
+| Mintlify | mintlify.com | Gate 2 失败：Starter $0 档不含 AI；AI credits（10k/月）绑定 Pro $450/月；定价页明示"first month of credits on us"仅限付费 |
+| GitBook | gitbook.com | Gate 2 失败：Free 个人档无 AI（AI search=Premium $65/月起，AI Assistant=Ultimate $249/月起） |
+| Flowise | flowiseai.com | Gate 2 失败：Cloud Free 档（2 flows/100 predictions）模型全 BYOK，Claude 需自有 Anthropic key |
+| Langflow (DataStax) | langflow.org | Gate 2 失败：免费 cloud 账号存在但模型需自带 key（Anthropic 为可连 provider 非托管免费） |
+| LangSmith/LangChain | langchain.com | Gate 2 失败：Free 档 5,000 traces/月 但 LLM Gateway 托管模型（含 Claude）仅付费档；LCU 付费制 |
+| CrewAI Studio | crewai.com | Gate 2 失败：Free 档 50 executions/月 但推理 BYOK（平台费不含模型） |
+| Voiceflow | voiceflow.com | Gate 2 失败：Free Starter 锁单一模型不含 Claude；Claude 属 Pro/Business |
+| Typebot | typebot.io | Gate 2 失败：Free 档 200 chats/月 但 AI 块需 BYOK/OpenAI；无托管 Claude |
+| Tiledesk | tiledesk.com | Gate 2 未验证：社区免费档存在，但免费托管 LLM 覆盖 Claude 无官方佐证 |
+| Windmill | windmill.dev | Gate 2 失败：OSS 免费自托管，Windmill AI 用自有 key；无平台托管 Claude 免费额度 |
+| QA Wolf | qawolf.com | Gate 2 无法验证：Platform 1¢/AI credit+15¢/runner min，免费试用存在，但 AI 底层模型（是否 Claude）无从证实 |
+| Vapi | vapi.ai | Gate 2 失败：Claude 仅 BYOK（直接 Anthropic key 或 AWS Bedrock），无 Vapi 托管 Claude 免费额度 |
+| Sourcebot | sourcebot.dev | Gate 2 失败：AI（Ask Sourcebot/Agent context）属 Pro $20/用户且模型可配置需自带 key；免费=自托管部署 |
+| Siena | siena.ai | Gate 2 失败：无公开免费档（$750/月起），免费试用仅按订单条款个案 |
+| Inkeep | inkeep.com | Gate 2 失败：无自助定价/免费档，企业销售制 |
+| Glide (GlideOS) | glideapps.com | Gate 2 无法验证：Free 档 Glide Agent 5 msgs + Limited credits，但托管模型身份（是否 Claude）无官方点名（公开物料以 OpenAI/Gemini 为主）；且 Glide 为大平台（100k+ 公司） |
+| Monica | monica.im | 命中约束 4（主流）+ 约束 3 隐忧：Free 档 40 次/日基础模型含 Claude 4.5 Haiku 属实且托管，但 10M+ 用户属大众平台；运营方 Butterfly Effect（HK）+ 中国大陆关联，支付方式页面有区域暂停字样 |
+| MaxAI | maxai.me | 命中约束 4（主流）：10M+ 用户广告支撑免费档含 Claude/GPT/Gemini 日配额，不收录 |
+| Glarity | glarity.app | Gate 2 未验证：免费档为 GPT 系（页面自述 Powered by ChatGPT/OpenAI Key），Claude 3.5 属 Pro 档描述，免费覆盖 Claude 无佐证 |
+| Jetpack AI (Automattic) | jetpack.com | Gate 2/约束 4：WordPress/Automattic 属大众平台；免费 20 请求/月，模型是否 Claude 无官方点名 |
+| WeWeb | weweb.io | Gate 2 无法验证：Free 档约 $1 AI credit（社区称 1-2M tokens），AI Gateway providers 页未点名 Claude（第三方称 Claude "coming soon"），不达"明确支持 Claude"标准 |
+| Lintrule | lintrule.com | Gate 2 无法验证：首页"Get started for free, no credit card"，但免费额度金额与底层模型（GPT-4o 还是 Claude）全站未公示；docs.lintrule.com 404 |
+| Kapa.ai | kapa.ai | Gate 2 失败：定价已转企业销售（"Request pricing"），无自助免费档 |
+| PearAI | trypear.ai | Gate 2 无法验证：pricing 页 JS 墙无内容；PearAI Router 为订阅制，免费档模型/额度不可核 |
+| OpenClaw 生态同类 | - | 见黑名单（openclaw-setup.me 等），非开发工具/平台托管类型 |
 
 ## Batch 2 Notes
 
@@ -227,68 +280,6 @@ This file tracks all platforms discovered across batches to avoid duplicates.
 - **本批未能覆盖的部分（如实记录）**: Reddit 对四路的 JSON/网页抓取全程返回 403，所有口碑判断均基于公司登记、官方页与新闻报道，无一手 Reddit/HN 帖文；三条 Cloudflare 挑战站（Foveance/AkaRouter/Leanroute）完全无法评估；无任何候选执行了真实注册与绑卡，故除上述两项实测外，所有"无需绑卡"均为按官方公示措辞采信；Sakura 的日本电话认证与外国信用卡能否通过未验证；AKI.IO 的"several million tokens"与 Regolo 的"Core Models"是否含 glm5.2 均需账号才能钉死。
 - **avoid-domains.txt 已升级为权威去重清单**: 除本批新遇的 105 个域名外，另补入 Batch 9-14 追踪表中 main 尚缺的域名及其派生 apex，使 main 上的名单不再依赖那 5 条未合并分支即可自洽。最终 **1153 行、无重复、无空行**（833 → 1153，+320）。后续批次只需读这一个文件即可完成去重。
 - **结构性建议**: 追踪表已在 6 条分支上分叉，建议按 batch9 → batch11 → batch12 → batch13 → batch14 → batch15 顺序合并。已实测确认 batch9-14 分支的 diff 虽显示"删除 826 行 avoid list"，但因合并基点 e15410b 本就没有该文件，三方合并会自动保留 main 侧的新增文件——无需任何手工干预。
-| 18 | DocsBot | docsbot.ai | 2026-08-26（Free 档 100 AI credits/月 无卡，FAQ 明示"All supported models are available on every plan through your included AI Credits"，models 目录含 Claude Opus 5/Sonnet 5/Fable 5/Opus 4.8/4.7，BYOK 可选非必需；UglyRobot LLC/特拉华/单人创始人 Aaron Edwards/SOC2 Type II→中风险） |
-| 18 | Browserbase | browserbase.com | 2026-08-26（Free 计划 $0/月 含 $5 model tokens，Model Gateway 托管 Anthropic（anthropic/claude-sonnet-4-6 等，单 key 一账单、市场价零加价），无卡；⚠️ $5 是月重置还是一次性未官方明示；Browserbase Inc./旧金山/$67.5M（KP/CRV/Notable）→低风险） |
-| 18 | Letta | letta.com | 2026-08-26（EDGE：Free 档 3 stateful agents + 有限 Letta Auto 托管配额，Auto 前端路由含 Claude 家族；⚠️ 免费池具体模型未官方点名，定价页强调免费路径主要靠 BYOK（ChatGPT/Codex/Kimi/zAI 编码计划）；Letta Inc./UC Berkeley MemGPT 孵化/$10M seed Felicis→中风险） |
-| 18 | TalkBerry | talkberry.ai | 2026-08-26（EDGE：AI 语言学习应用（浏览器+移动端），主页列 Claude Sonnet 4 托管模型，7 天全功能免费试用无卡；⚠️ 消费向产品、仅试用非永久免费、运营实体不透明（tenereteam）→中高风险） |
-| 18 | Virtuals EconomyOS | os.virtuals.io | 2026-08-26（live compute.virtuals.io/v1/models 64 模型含 Claude Opus 5/Fable 5/Opus 4.8、GLM-5.3/5.2、Kimi K3；免费周度 builder credits $200–$2,000（按 GitHub 仓库星级分 4 档），GitHub OAuth 自动或手动审批，无卡/KYC；Virtuals Pte. Ltd./新加坡/2021 年 PathDAO 转型/$16M seed→低风险，但需合格公共 repo 的注册门槛为 Moderate-Hard） |
-| 18 | Claudexia | claudexia.tech | 2026-08-26（EDGE：托管 Claude Opus 4.8/Sonnet 4.6/Haiku 4.5 proxy-to-Anthropic；$1 免费余额（加入 Telegram 即到账），Email/Telegram 秒注册、无 KYC；⚠️ 仅 $1→小额度、运营方匿名、CIS/俄罗斯市场定位伴制裁风险、YooKassa/CryptoCloud 支付→中高风险） |
-| 18 | Clawy AI Gateway | clawy.uk | 2026-08-26（EDGE：keyless 开放 API，hosted anthropic/claude-opus-4-8；前 5 次付费层级调用/免费/IP，x402 v2 + USDC(Base/Solana)，永久免费 crypto 信号端点为评价钩；⚠️ 匿名单运营者、无法律实体、gateway 为业余规模、.uk 父站含 zh alternate→高风险） |
-| 18 | AIWave | aiwave.live | 2026-08-26（EDGE：GLM-5/5.1/4-Flash + Kimi K2 开放，FAQ 称\"register with email, get $0.20 starter credit\"，但 changelog 横幅称 $1、Reddit/PH 宣传称 $5，口径三矛盾；域名 2026-06-07 注册、运营方匿名（ToS 仅名\"Waffo Pancake\"、HK 法）、PSP 未实名→中高风险） |
-| 18 | ChinaAPI | chinaapi.ai | 2026-08-26（GLM-5.2/5.1 + Kimi k2.7/k2.6；首页\"$2 API credit\"，ToS 承认新号 promotional trial Credits，guides 又称 $1；兑换码制（Email/Telegram/WhatsApp）；ApexNodes (Hong Kong) Limited 可查→中风险；⚠️ mirrors: chinaiapi.com/chinaapi-ru.com/chianapi.com） |
-| 18 | ChinaModelAPI | chinamodelapi.com | 2026-08-26（EDGE：GLM-5.3（2026-08-14 发布）+ Kimi K3；waitlist 推行\"free trial tokens\"非自助即领，one-off $9.9/$999 充值匹配赠金；域名 2026-05-06，USDT/USD1 仅限、自陈无智谱关联；匿名运营、无法律实体→高风险） |
-| Anything / create.xyz | create.xyz | 命中黑名单别名：产品已改名 "Anything"，站点内 11 处引用 anything.com（黑名单第 113 行已有），同产品换名排除；Free 计划 3,000 credits 属实但按约束直接弃 |
-| Tempo | tempo.new | Gate 2 失败（免费额度不覆盖目标模型）：Free 档 30 prompts/月（限 5/日），docs 明示免费默认模型为 GPT-5.4-mini，Claude/Codex 需付费计划或 BYOK key |
-| Mastra | mastra.ai | Gate 2 失败（非平台托管）：Starter Free 仅 observability 事件/CPU 时长，模型全 BYOK |
-| n8n | n8n.io | Gate 2 失败：Cloud 无免费档（€20/月起），自托管免费但模型 BYOK；"n8n-hosted AI" 为付费 |
-| Mintlify | mintlify.com | Gate 2 失败：Starter $0 档不含 AI；AI credits（10k/月）绑定 Pro $450/月；定价页明示"first month of credits on us"仅限付费 |
-| GitBook | gitbook.com | Gate 2 失败：Free 个人档无 AI（AI search=Premium $65/月起，AI Assistant=Ultimate $249/月起） |
-| Flowise | flowiseai.com | Gate 2 失败：Cloud Free 档（2 flows/100 predictions）模型全 BYOK，Claude 需自有 Anthropic key |
-| Langflow (DataStax) | langflow.org | Gate 2 失败：免费 cloud 账号存在但模型需自带 key（Anthropic 为可连 provider 非托管免费） |
-| LangSmith/LangChain | langchain.com | Gate 2 失败：Free 档 5,000 traces/月 但 LLM Gateway 托管模型（含 Claude）仅付费档；LCU 付费制 |
-| CrewAI Studio | crewai.com | Gate 2 失败：Free 档 50 executions/月 但推理 BYOK（平台费不含模型） |
-| Voiceflow | voiceflow.com | Gate 2 失败：Free Starter 锁单一模型不含 Claude；Claude 属 Pro/Business |
-| Typebot | typebot.io | Gate 2 失败：Free 档 200 chats/月 但 AI 块需 BYOK/OpenAI；无托管 Claude |
-| Tiledesk | tiledesk.com | Gate 2 未验证：社区免费档存在，但免费托管 LLM 覆盖 Claude 无官方佐证 |
-| Windmill | windmill.dev | Gate 2 失败：OSS 免费自托管，Windmill AI 用自有 key；无平台托管 Claude 免费额度 |
-| QA Wolf | qawolf.com | Gate 2 无法验证：Platform 1¢/AI credit+15¢/runner min，免费试用存在，但 AI 底层模型（是否 Claude）无从证实 |
-| Vapi | vapi.ai | Gate 2 失败：Claude 仅 BYOK（直接 Anthropic key 或 AWS Bedrock），无 Vapi 托管 Claude 免费额度 |
-| Sourcebot | sourcebot.dev | Gate 2 失败：AI（Ask Sourcebot/Agent context）属 Pro $20/用户且模型可配置需自带 key；免费=自托管部署 |
-| Siena | siena.ai | Gate 2 失败：无公开免费档（$750/月起），免费试用仅按订单条款个案 |
-| Inkeep | inkeep.com | Gate 2 失败：无自助定价/免费档，企业销售制 |
-| Glide (GlideOS) | glideapps.com | Gate 2 无法验证：Free 档 Glide Agent 5 msgs + Limited credits，但托管模型身份（是否 Claude）无官方点名（公开物料以 OpenAI/Gemini 为主）；且 Glide 为大平台（100k+ 公司） |
-| Letta 备用备注 | - | 同产品见 Discovered 第 3 条（EDGE） |
-| Monica | monica.im | 命中约束 4（主流）+ 约束 3 隐忧：Free 档 40 次/日基础模型含 Claude 4.5 Haiku 属实且托管，但 10M+ 用户属大众平台；运营方 Butterfly Effect（HK）+ 中国大陆关联，支付方式页面有区域暂停字样 |
-| MaxAI | maxai.me | 命中约束 4（主流）：10M+ 用户广告支撑免费档含 Claude/GPT/Gemini 日配额，不收录 |
-| Glarity | glarity.app | Gate 2 未验证：免费档为 GPT 系（页面自述 Powered by ChatGPT/OpenAI Key），Claude 3.5 属 Pro 档描述，免费覆盖 Claude 无佐证 |
-| TalkBerry 备用备注 | - | 同产品见 Discovered 第 4 条（EDGE） |
-| Jetpack AI (Automattic) | jetpack.com | Gate 2/约束 4：WordPress/Automattic 属大众平台；免费 20 请求/月，模型是否 Claude 无官方点名 |
-| WeWeb | weweb.io | Gate 2 无法验证：Free 档约 $1 AI credit（社区称 1-2M tokens），AI Gateway providers 页未点名 Claude（第三方称 Claude "coming soon"），不达"明确支持 Claude"标准 |
-| Lintrule | lintrule.com | Gate 2 无法验证：首页"Get started for free, no credit card"，但免费额度金额与底层模型（GPT-4o 还是 Claude）全站未公示；docs.lintrule.com 404 |
-| Kapa.ai | kapa.ai | Gate 2 失败：定价已转企业销售（"Request pricing"），无自助免费档 |
-| PearAI | trypear.ai | Gate 2 无法验证：pricing 页 JS 墙无内容；PearAI Router 为订阅制，免费档模型/额度不可核 |
-| OpenClaw 生态同类 | - | 见黑名单（openclaw-setup.me 等），非开发工具/平台托管类型 |
-
-## Batch 18 Notes (Lane D — 开发工具/SaaS 免费捆绑 Claude/GLM/Kimi)
-
-- **本批分工**: Lane D 专门扫"非纯中转站"——把免费 Claude/GLM/Kimi 打包进自家免费档的开发工具/SaaS（编码 agent/IDE、低代码、工作流自动化、测试监控、文档/CMS、浏览器扩展、agent 框架）。A/B/C  lane 并行覆盖其他类型。
-- **本批最硬的证据**: DocsBot——官方 FAQ 原文 "All supported models are available on every plan through your included AI Credits" + /models 目录实测列出 Claude Opus 5/Sonnet 5/Fable 5/Opus 4.8/4.7（2026-07/06/05 发布档），100 credits/月免费可花在 Claude 上（更大模型扣更多 credits）；Browserbase——官方 docs "Model Gateway" 列 anthropic/claude-sonnet-4-6 示例 + 免费计划 "$5 in tokens" + 官方定价页 "Start free, no credit card needed"，模型以市场价直连价计费零加价，实为"测试/agent 基建免费送 Claude tokens"的最干净案例。
-- **核心洞察**: 免费托管 Claude 在"非纯中转"的开发者工具里极稀缺。绝大多数低代码（Flowise/Langflow/CrewAI/Mastra/n8n/WeWeb）免费档模型全是 BYOK；文档/CMS 的 AI 基本只在付费档（Mintlify/GitBook/Slite）；最大众的三个编码工具（Cursor/Windsurf/Copilot）免费档的 Claude 份额极小且都在黑名单。真正达标的就 DocsBot/Browserbase 两家 + Letta/TalkBerry 两个边缘。
-- **典型 Gate 2 陷阱（下批复用）**: ①"Free"只指平台层（observability/executions/browser time）而模型 BYOK（Mastra/CrewAI/LangSmith/n8n/Flowise/Langflow/Sourcebot）；②免费档只有一个非目标模型兜底（Tempo 默认 GPT-5.4-mini、Voiceflow Starter 锁单模型、VibeMaestro 免费=GPT-OSS 20B）；③模型目录有 Claude 但免费额度不覆盖（Mintlify 10k credits 只给 Pro；Chatbase Hobby 起才有 Anthropic）。检查顺序：先找"hosted/by-key"字样，再看免费档模型白名单。
-- **create.xyz → Anything 改名陷阱**: create.xyz 全站已改叫 "Anything" 且 11 处引用 anything.com（黑名单第 113 行），同产品换名重发命中黑名单即弃——验证时必须抓站点品牌自述，不能只看 URL。
-- **monica.im 判定记录**: 免费 40 次/日基础模型含 Claude 4.5 Haiku 为真且托管，但 10M+ 用户（LinkedIn 自述）命中"大众平台不收录"；运营方 Butterfly Effect (HK) 与中国大陆关联、支付页有区域暂停字样，按约束 3/4 双杀。
-- **未能覆盖**: Reddit 全程 403 无法取一手口碑；WeWeb AIGateway providers 在 VitePress SPA 里无法静态抓取（.md 404）；PearAI pricing JS 墙；solo.build DNS 失效（000）无法评估；Browserbase $5 tokens 月重置 vs 一次性未在公开页钉死（官方 blog 提"monthly"额度模式，仍建议开号复核）。
-
-## Batch 18 Notes (Lane C — Regional Platforms)
-
-- **lane 范围与分工**: batch18 四路并行，本 lane C = 区域/非主流平台（拉美、非洲、中东、东南亚、南亚、东欧、日韩台、澳新）。A 路 = 新发布平台；B 路 = 免费档打包 Claude/GLM/Kimi 的开发工具；D 路 = crypto/去中心化推理。
-- **本 lane 判定（与 Batch 15 Lane B 的区域口径一致）**: 目标区域清单虽未列西欧，但沿用了 Batch 15 的"非美非中区域"惯例——GreenPT（荷兰）作为 EU 主权/可持续定位的非主流平台收录并明确标注地域；FastRouter 团队印度 Hyderabad 为主，归入南亚向候选。
-- **GreenPT Gate 2 证据链（本 lane 最有价值的验证）**: 官方 use-greenpt-in-claude-code 页原文"You pay per token through GreenPT API credits, and every new account starts with a 14-day free trial, no credit card required"——把 14 天试用直接放进 API 集成语境的唯一官方句子；docs 订阅页"Every plan includes a 14-day free trial"且 API-only 档标价 Free。⚠️ 三方口径（felloai 评测被 Cloudflare 挡住）称 API-only 新号赠 €5 credits，但 greenpt.com/create-account 的 flight data 只找到"Step 1 · Add credits / No subscription is required for API access"和"You already have €{balance} in credits"占位串，未找到 €5 原文；pricing 页"no credit card required"与注册流"verify your payment details (a tiny test charge)"存在措辞矛盾——按"报告矛盾而非采信有利解读"处理，两处都在报告里如实标注。
-- **FastRouter 判定**: 官网模型页 134 个模型链接实测含 moonshotai/kimi-k3 + anthropic/claude-fable-5|opus-5|sonnet-5（Gate 1 过，靠 Kimi K3/Claude 而非 GLM——GLM 最高仅 z-ai/glm-5、glm-5.1，models.dev 47 模型快照亦无 glm-5.2）；免费证据 = 首页"Get Millions Of Tokens To Start...No credit card required" + Starter Free forever 档 + ToS §1(D)"free Credits in a trial Service automatically expire in 30 days"（ToS 记录 entity = "AI.tech Ltd"，注册地未披露）；:free 路由（10 req/org/日）需正余额 >$1。
-- **区域筛选的硬现实（如实记录）**: 拉美/非洲/中东/东南亚/南亚本地 API 中转在搜索与 models.dev 全库（200 providers）交叉后，能同时过 Claude/GLM/Kimi 门槛 + 免费档门槛的区域实体屈指可数，且大多数已在 avoid-domains.txt 或 prior batches 覆盖（Kenari/Sakura/UserLocal/Magalu/Maritaca/Siam.ai/FPT Cloud/AICredits/OlaKrutrim/E2E/getmerlin/AICompute 等）。本 lane 报告的 22+ 条过滤日志即筛选密度证明；0-2 个达标的薄批次结果与 Batch 19/20/22 先例一致，不做人为填充。
-- **models.dev 全库交叉分析**: 4.3MB/200 providers 解析后，同时含 claude/fable + glm + kimi 键且非黑名单的 provider 约 40 家，其中区域 TLD/实体命中的只有 Kenari（已在黑名单）；greenpt/fastrouter/evroc/cortecs/ambient/coralbricks/lilac/meganova/xpersona/daoxe 等均通过该口径进入本 lane 验证队列。
-- **未能覆盖的方法学限制**: Reddit/HN 全程 403 无一手口碑；felloai.com 与多条 Cloudflare 挑战站无法静态抓取；cortecs.ai、jalapeno-cloud.ai、docs.greenpt.ai 部分子页为 Next.js JS 渲染，靠 flight-data 提取与 web_search 摘要补证；所有"免卡"结论均按官方公示措辞采信，无人真正注册到 dashboard 证实 €5 赠金与 :free 路由阈值。
-
 ## Batch 18 Notes (Lane A — New-Launch Relays)
 
 - **lane 范围与分工**: batch18 四路并行，本 lane A = 近 90 天窗口（2026-05-27 至 2026-08-26）内新发布的 AI API 中转/网关/聚合平台，须同时过 Gate 1（Claude/GLM/Kimi 任一）+ Gate 2（任何形式免费福利），并受约束 4 排除主流平台。线索源：Product Hunt 每日页（hunted.space 解析）、HN Show HN（Algolia API numericFilters created_at_i>1748217600,<1785110400）、GitHub created:>2026-05-25 仓库扫描、三个 awesome 目录站（mnfst/awesome-free-llm-apis、freellm.net、OpenBox）。
@@ -302,20 +293,50 @@ This file tracks all platforms discovered across batches to avoid duplicates.
 ## Batch 18 Notes (Lane B — Crypto/Web3 LLM Gateways)
 
 - **lane 范围与分工**: batch18 四路并行，本 lane B = x402 协议网关、区块链推理市场、加密支付 LLM 聚合商、去中心化计算网络、链上（Base/Solana/NEAR/Arbitrum）AI 平台、加密 agent 平台捆绑免费 LLM 访问。线索源：awesome-x402 全量目录（1541 行）、github.com/orgs/topics、直接站抓取。
-- **收录 2 solid + 1 edge**: Virtuals EconomyOS（最结构化免费套餐，但免费额度门控在 GitHub 仓库资格）、Claudexia（$1 小额起手，匿名运营）、Clawy AI Gateway（5 次免费 Claude Opus、keyless 零注册、业余规模）。Virtuals 的每周 $200-$2000 免费额度是历史上单次打野发现的最大额度——但入账条件是 GitHub OSS 仓库有 100+ 星。
+- **原始候选 2 solid + 1 edge，严格复核后 2 保留 + 1 排除**: Virtuals EconomyOS（正式保留）、Claudexia（边缘保留）；Clawy AI Gateway 因父站存在可访问中文本地化页面，在 Batch 19 审计中移入 Excluded。Virtuals 的每周 $200-$2000 免费额度仍是本批最大额度，但入账条件是 GitHub OSS 仓库有 100+ 星。
 - **最硬证据**: Virtuals——live GET compute.virtuals.io/v1/models 返回 64 模型（含全部三大族）；Clawy——真实 keyless x402，llms.txt 白纸黑字"first 5 calls to the paid tiers are free per subscriber (by IP)"。
 - **x402 生态全景记录**: 扫描 awesome-x402 后，大多数 x402 推理网关要么无免费额度（Surplus Intelligence 382 模型全都是 paid-only、CheapestInference 订阅制、x402engine 按次付费、Bankr Bot $0 起步）、要么 Gate 1 不达标（BridgeNode 只有 DeepSeek、BORT Inference 只有 DeepSeek、Zuluworks 只有 Llama）、要么已被黑名单覆盖（venice.ai/inference.net/tx402.ai/near.ai/heurist.ai 等 14 家撞单即丢）。x402 生态当前有效的免费 Claude 路径仅 Clawy 一家，远比最初预期稀少。
-- **ATXP/atxp.chat 待复核**: atxp.ai（新域名）与 atxp.chat（已在黑名单）为同产品——atxp.ai docs 显示 $5 agent credits + LLM gateway 含 Claude/GPT/Gemini/Llama，是强候选；若 atxp.chat 认定已过期，atxp.ai 可单独收录。留待 Batch 19 判定。
-- **未能覆盖**: Reddit 全程 403；所有"免费"/"无卡"/"无 KYC"按官方公示措辞采信；未执行链上钱包连接或 USDC 支付；x402 桥接的实际调用延迟未测。Clawy 的 zh locale 做了检查——父站有 7 语种面向（含 zh alternate），但 x-default 为 EN，按 deRouter Batch 2 先例仍通过；酌情在报告中标注。
+- **ATXP/atxp.chat 复核结论**: Batch 19 已确认 `atxp.ai` 明示 “for Humans atxp.chat”，且均由 Circuit & Chisel 运营；`atxp.ai`/`atxp.chat`/`atxp.email` 按同一产品别名避让，不单独收录。
+- **未能覆盖**: Reddit 全程 403；所有"免费"/"无卡"/"无 KYC"按官方公示措辞采信；未执行链上钱包连接或 USDC 支付；x402 桥接的实际调用延迟未测。Batch 19 复核确认 Clawy 父站存在可访问的 `/zh/which-claude-model.html` 中文页面，推翻原先仅凭 x-default=EN 的有利判断并正式排除。
+
+## Batch 18 Notes (Lane C — Regional Platforms)
+
+- **lane 范围与分工**: batch18 四路并行，本 lane C = 区域/非主流平台（拉美、非洲、中东、东南亚、南亚、东欧、日韩台、澳新）。A 路 = 新发布平台；B 路 = crypto/去中心化推理；D 路 = 免费档打包 Claude/GLM/Kimi 的开发工具。
+- **本 lane 判定（与 Batch 15 Lane B 的区域口径一致）**: 目标区域清单虽未列西欧，但沿用了 Batch 15 的"非美非中区域"惯例——GreenPT（荷兰）作为 EU 主权/可持续定位平台进入复核，FastRouter 团队印度 Hyderabad 为主、归入南亚候选；Batch 19 支付审计后两者均因 checkout/payment-method allowlist 未公开而列 Provisional。
+- **GreenPT Gate 2 证据链（本 lane 最有价值的验证）**: 官方 use-greenpt-in-claude-code 页原文"You pay per token through GreenPT API credits, and every new account starts with a 14-day free trial, no credit card required"——把 14 天试用直接放进 API 集成语境的唯一官方句子；docs 订阅页"Every plan includes a 14-day free trial"且 API-only 档标价 Free。⚠️ 三方口径（felloai 评测被 Cloudflare 挡住）称 API-only 新号赠 €5 credits，但 greenpt.com/create-account 的 flight data 只找到"Step 1 · Add credits / No subscription is required for API access"和"You already have €{balance} in credits"占位串，未找到 €5 原文；pricing 页"no credit card required"与注册流"verify your payment details (a tiny test charge)"存在措辞矛盾——按"报告矛盾而非采信有利解读"处理，两处都在报告里如实标注。
+- **FastRouter 判定**: 官网模型页 134 个模型链接实测含 moonshotai/kimi-k3 + anthropic/claude-fable-5|opus-5|sonnet-5（Gate 1 过，靠 Kimi K3/Claude 而非 GLM——GLM 最高仅 z-ai/glm-5、glm-5.1，models.dev 47 模型快照亦无 glm-5.2）；免费证据 = 首页"Get Millions Of Tokens To Start...No credit card required" + Starter Free forever 档 + ToS §1(D)"free Credits in a trial Service automatically expire in 30 days"（ToS 记录 entity = "AI.tech Ltd"，注册地未披露）；:free 路由（10 req/org/日）需正余额 >$1。
+- **区域筛选的硬现实（如实记录）**: 拉美/非洲/中东/东南亚/南亚本地 API 中转在搜索与 models.dev 全库（200 providers）交叉后，能同时过 Claude/GLM/Kimi 门槛 + 免费档门槛的区域实体屈指可数，且大多数已在 avoid-domains.txt 或 prior batches 覆盖（Kenari/Sakura/UserLocal/Magalu/Maritaca/Siam.ai/FPT Cloud/AICredits/OlaKrutrim/E2E/getmerlin/AICompute 等）。本 lane 报告的 22+ 条过滤日志即筛选密度证明；0-2 个达标的薄批次结果与 Batch 19/20/22 先例一致，不做人为填充。
+- **models.dev 全库交叉分析**: 4.3MB/200 providers 解析后，同时含 claude/fable + glm + kimi 键且非黑名单的 provider 约 40 家，其中区域 TLD/实体命中的只有 Kenari（已在黑名单）；greenpt/fastrouter/evroc/cortecs/ambient/coralbricks/lilac/meganova/xpersona/daoxe 等均通过该口径进入本 lane 验证队列。
+- **未能覆盖的方法学限制**: Reddit/HN 全程 403 无一手口碑；felloai.com 与多条 Cloudflare 挑战站无法静态抓取；cortecs.ai、jalapeno-cloud.ai、docs.greenpt.ai 部分子页为 Next.js JS 渲染，靠 flight-data 提取与 web_search 摘要补证；所有"免卡"结论均按官方公示措辞采信，无人真正注册到 dashboard 证实 €5 赠金与 :free 路由阈值。
+
+## Batch 18 Notes (Lane D — 开发工具/SaaS 免费捆绑 Claude/GLM/Kimi)
+
+- **本批分工**: Lane D 专门扫"非纯中转站"——把免费 Claude/GLM/Kimi 打包进自家免费档的开发工具/SaaS（编码 agent/IDE、低代码、工作流自动化、测试监控、文档/CMS、浏览器扩展、agent 框架）。A/B/C  lane 并行覆盖其他类型。
+- **本批最硬的模型/免费证据**: DocsBot 的官方 FAQ 与模型目录证明 100 credits/月可用于 Claude；Browserbase 的 docs 与 Free 计划证明 $5 model tokens 可用于托管 Claude。Batch 19 支付审计发现二者均未公开充值 checkout/payment-method allowlist，因此改列 Provisional，而不是降低模型与免费证据强度。
+- **核心洞察**: 免费托管 Claude 在"非纯中转"的开发者工具里极稀缺。绝大多数低代码（Flowise/Langflow/CrewAI/Mastra/n8n/WeWeb）免费档模型全是 BYOK；文档/CMS 的 AI 基本只在付费档（Mintlify/GitBook/Slite）；最大众的三个编码工具（Cursor/Windsurf/Copilot）免费档的 Claude 份额极小且都在黑名单。模型/免费层面最接近的是 DocsBot/Browserbase，Letta/TalkBerry 证据更弱；支付与免费模型覆盖复核后四者均列 Provisional。
+- **典型 Gate 2 陷阱（下批复用）**: ①"Free"只指平台层（observability/executions/browser time）而模型 BYOK（Mastra/CrewAI/LangSmith/n8n/Flowise/Langflow/Sourcebot）；②免费档只有一个非目标模型兜底（Tempo 默认 GPT-5.4-mini、Voiceflow Starter 锁单模型、VibeMaestro 免费=GPT-OSS 20B）；③模型目录有 Claude 但免费额度不覆盖（Mintlify 10k credits 只给 Pro；Chatbase Hobby 起才有 Anthropic）。检查顺序：先找"hosted/by-key"字样，再看免费档模型白名单。
+- **create.xyz → Anything 改名陷阱**: create.xyz 全站已改叫 "Anything" 且 11 处引用 anything.com（黑名单第 113 行），同产品换名重发命中黑名单即弃——验证时必须抓站点品牌自述，不能只看 URL。
+- **monica.im 判定记录**: 免费 40 次/日基础模型含 Claude 4.5 Haiku 为真且托管，但 10M+ 用户（LinkedIn 自述）命中"大众平台不收录"；运营方 Butterfly Effect (HK) 与中国大陆关联、支付页有区域暂停字样，按约束 3/4 双杀。
+- **未能覆盖**: Reddit 全程 403 无法取一手口碑；WeWeb AIGateway providers 在 VitePress SPA 里无法静态抓取（.md 404）；PearAI pricing JS 墙；solo.build DNS 失效（000）无法评估；Browserbase $5 tokens 月重置 vs 一次性未在公开页钉死（官方 blog 提"monthly"额度模式，仍建议开号复核）。
 
 ## Batch 18 Final Consolidated Summary
 
-- **四路并行总裂变**: A=新发布窗口、B=crypto/Web3、C=区域非主流、D=开发工具/SaaS 免费捆绑。四路合计评估 **约 128 个候选**，去重后收录 **12 个**（6 solid + 6 edge），排除 **100+ 平台**。去重清单 1170→1274（+104）。
-- **本批最强发现**: Virtuals EconomyOS（每周 $200-2000，Claude/GLM/Kimi 全覆盖）、Browserbase（$5 托管 Claude tokens 零加价、VC-backed 低风险）、GreenPT（EU 主权 Kimi+GLM、14 天无卡试用的唯一 API 集成级证据）。
+- **四路并行总裂变**: A=新发布窗口、B=crypto/Web3、C=区域非主流、D=开发工具/SaaS 免费捆绑。四路合计评估 **约 128 个候选**；Batch 19 严格复核后为 **5 个正式发现 + 6 个 Provisional + 1 个排除**，其余排除 **100+ 平台**。去重清单 1170→1274（+104）。
+- **严格复核后的正式发现**: Virtuals EconomyOS、Claudexia、AIWave、ChinaAPI、ChinaModelAPI。Browserbase、GreenPT、FastRouter、DocsBot、Letta、TalkBerry 因支付或免费模型覆盖证据未闭环改列 Provisional；Clawy 因中文本地化排除。
 - **本批最薄环节**: 无一条候选经真实注册验证——所有"无卡"/"免费额度"按官方公示措辞采信；待账后复核清单：Virtuals credits 是否按 GitHub 星自动到账、GreenPT 14 天 trial 是否零摩擦、AIWave 额度到底是 $0.20/$1/$5、ChinaAPI $2 兑换码兑现路径、FastRouter "millions of tokens" 精确值。
 - **约束 1（中文）命中记录**: Tokeness（完整 zh-CN/zh-TW + API 中转站自述）、Daoxe（中文首页）、AIAPI.world+glm5api.com（zh 版）、AI.cc（CN 切换）、MODELOC（默认中文）、8 条 OpenBox 塑料目录站、JarvisClaw（EN/中文 toggle）、Based AI（中文 locale+USDC 402）、除此 Lane C（Regional）亦全面检查各候选站有无 zh 路径 404。
 - **约束 4（主流）执行**: OpenRouter、Vercel、NVIDIA、Cloudflare、Groq、Cerebras、GitHub Models 均不收录但可用作基准比价；Glide 100k+ 公司、Monica 10M+ 用户、MaxAI 10M+ 用户不收录；DigitalOcean Inference 已在 Batch 15 判定不收录但用作基准。
-- **支付零容忍裁决**: 任何"只需 Stripe 但未开 vendor payment-method allowlist"的平台不按通过处理——本批沿用了 Batch 19/20/22 的支付严格标准，所有收录平台仅当公开支付品牌明确不含 WeChat Pay/Alipay/UnionPay 时才升级。
+- **支付零容忍裁决**: 任何未公开 vendor payment-method allowlist 的平台不按完整通过处理；因此 GreenPT、FastRouter、DocsBot、Browserbase、TalkBerry 在 Batch 19 审计中均降为 Provisional，避免把“初始免卡”错误等同于“确认无中国支付方式”。
 - **avoid-domains.txt 升级**: 1274 行唯一域名、无重复、无空行，覆盖 main + 4 lanes' discoveries + 全量排除。
 - **Reddit 限制**: Reddit JSON/网页全程 403，AIWave 的 r/huggingface（1uouyeo）与 r/SideProject（1uorgrp/1uqmwlt）推广帖无法一手核验；Product Hunt 具体上线日期经 hunted.space 每日页仅能部分解析（每页 regex 只捕获前 ~7–20 条）。AIWave 窗口判定以 changelog（beta 2026-06-01、网站 2026-06-23）与 RDAP（2026-06-07）为准。
 - **同产品域名变体排查**: ChinaAPI → chinaiapi.com(301)/chinaapi-ru.com/chianapi.com；AIAPI.world → glm5api.com 落地页；Kimi 生态 → kimi-k2.org（官方营销联盟站）/ kimik2ai.com（定价信息站）均非中转，已排除并加入 avoid 清单。
+
+## Batch 19 Notes
+
+- **去重先行**: 开始搜索前合并 main、未合并 Batch 18 分支及历史 tracker，生成 1345 条 host/apex 临时避让集；四路候选均先做 apex、子域、品牌改名与镜像碰撞。ATXP 的 `atxp.ai`/`atxp.chat`/`atxp.email`、Team-GPT → Juma 等别名全部按同一产品排除。
+- **四路结果**: A=近 90 天新发布，B=crypto/x402，C=regional，D=开发工具/SaaS。严格复核后只有 Agentuity 通过模型与免费硬门，但因充值支付方式未公开而保留为 Provisional；本批 0 个完整通过，不为满足 5–7 个目标而放宽硬门槛。
+- **Agentuity 证据链与降级原因**: pricing FAQ 同时确认 `$5 in free credits`、`no credit card required`、`Every feature ... AI Gateway calls`；gateway 产品页确认无 provider key 可直接调用 Anthropic，BYOK 只是可选；docs 明示 `claude-sonnet-4-5` 和 `claude-haiku-4-5`。公司实体、五位创始人与 $4M seed 均有公开来源，风险低。但官网只说后续“credit card”，没有公开 checkout 或 payment-method allowlist；搜索与未登录 app 均无法明确排除 Alipay/WeChat Pay/UnionPay，因此不称完整通过。
+- **最接近但排除**: Agnic 的 $5 quickstart balance 显示 `network: base-sepolia`，未证明可扣生产 Claude；KimiK3.online 虽有 500 注册 credits + 50/日与 `kimi-k3` API，但官方 JSON-LD 声明 Chinese/zh、运营方匿名且上游说明矛盾；CLAILA 的 7 天 Pro 试用可用 Claude，但必须 Stripe 绑卡且自动续费，作为消费聊天产品不升级为 API 发现；TestSprite/Easy-Peasy/ApiFlux 有免费 Claude 或 GLM/Kimi 路径，但均存在明确中文本地化；BlockRun 实测请求 `nvidia/glm-4.7` 却返回 Nemotron，模型不符。
+- **方法学纠偏**: 支付品牌未公开时只记录“未核实”，不从 Stripe 推断卡品牌；搜索摘要只作线索，硬门槛最终以官方 pricing/docs/live endpoint 为准；任何额度金额、覆盖模型或语言证据冲突都作不利解释。
+- **验证边界**: 本批未创建候选账号，Agentuity 的 $5 到账、过期日和实际 Claude 扣费未做账号级实测；Reddit 抓取仍受 403 限制。所有“无卡/无 KYC”结论仅按公开注册与官方条款采信。
+- **avoid-domains.txt 升级**: 汇总四路新遇到的产品、子域和别名后达到 1541 条唯一域名，无重复、无空行并保持排序；公司登记、新闻、评价和通用搜索来源域名不污染产品避让清单。

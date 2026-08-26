@@ -188,3 +188,48 @@ This file tracks all platforms discovered across batches to avoid duplicates.
 - **本批未能覆盖的部分（如实记录）**: Reddit 对四路的 JSON/网页抓取全程返回 403，所有口碑判断均基于公司登记、官方页与新闻报道，无一手 Reddit/HN 帖文；三条 Cloudflare 挑战站（Foveance/AkaRouter/Leanroute）完全无法评估；无任何候选执行了真实注册与绑卡，故除上述两项实测外，所有"无需绑卡"均为按官方公示措辞采信；Sakura 的日本电话认证与外国信用卡能否通过未验证；AKI.IO 的"several million tokens"与 Regolo 的"Core Models"是否含 glm5.2 均需账号才能钉死。
 - **avoid-domains.txt 已升级为权威去重清单**: 除本批新遇的 105 个域名外，另补入 Batch 9-14 追踪表中 main 尚缺的域名及其派生 apex，使 main 上的名单不再依赖那 5 条未合并分支即可自洽。最终 **1153 行、无重复、无空行**（833 → 1153，+320）。后续批次只需读这一个文件即可完成去重。
 - **结构性建议**: 追踪表已在 6 条分支上分叉，建议按 batch9 → batch11 → batch12 → batch13 → batch14 → batch15 顺序合并。已实测确认 batch9-14 分支的 diff 虽显示"删除 826 行 avoid list"，但因合并基点 e15410b 本就没有该文件，三方合并会自动保留 main 侧的新增文件——无需任何手工干预。
+| 18 | DocsBot | docsbot.ai | 2026-08-26（Free 档 100 AI credits/月 无卡，FAQ 明示"All supported models are available on every plan through your included AI Credits"，models 目录含 Claude Opus 5/Sonnet 5/Fable 5/Opus 4.8/4.7，BYOK 可选非必需；UglyRobot LLC/特拉华/单人创始人 Aaron Edwards/SOC2 Type II→中风险） |
+| 18 | Browserbase | browserbase.com | 2026-08-26（Free 计划 $0/月 含 $5 model tokens，Model Gateway 托管 Anthropic（anthropic/claude-sonnet-4-6 等，单 key 一账单、市场价零加价），无卡；⚠️ $5 是月重置还是一次性未官方明示；Browserbase Inc./旧金山/$67.5M（KP/CRV/Notable）→低风险） |
+| 18 | Letta | letta.com | 2026-08-26（EDGE：Free 档 3 stateful agents + 有限 Letta Auto 托管配额，Auto 前端路由含 Claude 家族；⚠️ 免费池具体模型未官方点名，定价页强调免费路径主要靠 BYOK（ChatGPT/Codex/Kimi/zAI 编码计划）；Letta Inc./UC Berkeley MemGPT 孵化/$10M seed Felicis→中风险） |
+| 18 | TalkBerry | talkberry.ai | 2026-08-26（EDGE：AI 语言学习应用（浏览器+移动端），主页列 Claude Sonnet 4 托管模型，7 天全功能免费试用无卡；⚠️ 消费向产品、仅试用非永久免费、运营实体不透明（tenereteam）→中高风险） |
+| Anything / create.xyz | create.xyz | 命中黑名单别名：产品已改名 "Anything"，站点内 11 处引用 anything.com（黑名单第 113 行已有），同产品换名排除；Free 计划 3,000 credits 属实但按约束直接弃 |
+| Tempo | tempo.new | Gate 2 失败（免费额度不覆盖目标模型）：Free 档 30 prompts/月（限 5/日），docs 明示免费默认模型为 GPT-5.4-mini，Claude/Codex 需付费计划或 BYOK key |
+| Mastra | mastra.ai | Gate 2 失败（非平台托管）：Starter Free 仅 observability 事件/CPU 时长，模型全 BYOK |
+| n8n | n8n.io | Gate 2 失败：Cloud 无免费档（€20/月起），自托管免费但模型 BYOK；"n8n-hosted AI" 为付费 |
+| Mintlify | mintlify.com | Gate 2 失败：Starter $0 档不含 AI；AI credits（10k/月）绑定 Pro $450/月；定价页明示"first month of credits on us"仅限付费 |
+| GitBook | gitbook.com | Gate 2 失败：Free 个人档无 AI（AI search=Premium $65/月起，AI Assistant=Ultimate $249/月起） |
+| Flowise | flowiseai.com | Gate 2 失败：Cloud Free 档（2 flows/100 predictions）模型全 BYOK，Claude 需自有 Anthropic key |
+| Langflow (DataStax) | langflow.org | Gate 2 失败：免费 cloud 账号存在但模型需自带 key（Anthropic 为可连 provider 非托管免费） |
+| LangSmith/LangChain | langchain.com | Gate 2 失败：Free 档 5,000 traces/月 但 LLM Gateway 托管模型（含 Claude）仅付费档；LCU 付费制 |
+| CrewAI Studio | crewai.com | Gate 2 失败：Free 档 50 executions/月 但推理 BYOK（平台费不含模型） |
+| Voiceflow | voiceflow.com | Gate 2 失败：Free Starter 锁单一模型不含 Claude；Claude 属 Pro/Business |
+| Typebot | typebot.io | Gate 2 失败：Free 档 200 chats/月 但 AI 块需 BYOK/OpenAI；无托管 Claude |
+| Tiledesk | tiledesk.com | Gate 2 未验证：社区免费档存在，但免费托管 LLM 覆盖 Claude 无官方佐证 |
+| Windmill | windmill.dev | Gate 2 失败：OSS 免费自托管，Windmill AI 用自有 key；无平台托管 Claude 免费额度 |
+| QA Wolf | qawolf.com | Gate 2 无法验证：Platform 1¢/AI credit+15¢/runner min，免费试用存在，但 AI 底层模型（是否 Claude）无从证实 |
+| Vapi | vapi.ai | Gate 2 失败：Claude 仅 BYOK（直接 Anthropic key 或 AWS Bedrock），无 Vapi 托管 Claude 免费额度 |
+| Sourcebot | sourcebot.dev | Gate 2 失败：AI（Ask Sourcebot/Agent context）属 Pro $20/用户且模型可配置需自带 key；免费=自托管部署 |
+| Siena | siena.ai | Gate 2 失败：无公开免费档（$750/月起），免费试用仅按订单条款个案 |
+| Inkeep | inkeep.com | Gate 2 失败：无自助定价/免费档，企业销售制 |
+| Glide (GlideOS) | glideapps.com | Gate 2 无法验证：Free 档 Glide Agent 5 msgs + Limited credits，但托管模型身份（是否 Claude）无官方点名（公开物料以 OpenAI/Gemini 为主）；且 Glide 为大平台（100k+ 公司） |
+| Letta 备用备注 | - | 同产品见 Discovered 第 3 条（EDGE） |
+| Monica | monica.im | 命中约束 4（主流）+ 约束 3 隐忧：Free 档 40 次/日基础模型含 Claude 4.5 Haiku 属实且托管，但 10M+ 用户属大众平台；运营方 Butterfly Effect（HK）+ 中国大陆关联，支付方式页面有区域暂停字样 |
+| MaxAI | maxai.me | 命中约束 4（主流）：10M+ 用户广告支撑免费档含 Claude/GPT/Gemini 日配额，不收录 |
+| Glarity | glarity.app | Gate 2 未验证：免费档为 GPT 系（页面自述 Powered by ChatGPT/OpenAI Key），Claude 3.5 属 Pro 档描述，免费覆盖 Claude 无佐证 |
+| TalkBerry 备用备注 | - | 同产品见 Discovered 第 4 条（EDGE） |
+| Jetpack AI (Automattic) | jetpack.com | Gate 2/约束 4：WordPress/Automattic 属大众平台；免费 20 请求/月，模型是否 Claude 无官方点名 |
+| WeWeb | weweb.io | Gate 2 无法验证：Free 档约 $1 AI credit（社区称 1-2M tokens），AI Gateway providers 页未点名 Claude（第三方称 Claude "coming soon"），不达"明确支持 Claude"标准 |
+| Lintrule | lintrule.com | Gate 2 无法验证：首页"Get started for free, no credit card"，但免费额度金额与底层模型（GPT-4o 还是 Claude）全站未公示；docs.lintrule.com 404 |
+| Kapa.ai | kapa.ai | Gate 2 失败：定价已转企业销售（"Request pricing"），无自助免费档 |
+| PearAI | trypear.ai | Gate 2 无法验证：pricing 页 JS 墙无内容；PearAI Router 为订阅制，免费档模型/额度不可核 |
+| OpenClaw 生态同类 | - | 见黑名单（openclaw-setup.me 等），非开发工具/平台托管类型 |
+
+## Batch 18 Notes (Lane D — 开发工具/SaaS 免费捆绑 Claude/GLM/Kimi)
+
+- **本批分工**: Lane D 专门扫"非纯中转站"——把免费 Claude/GLM/Kimi 打包进自家免费档的开发工具/SaaS（编码 agent/IDE、低代码、工作流自动化、测试监控、文档/CMS、浏览器扩展、agent 框架）。A/B/C  lane 并行覆盖其他类型。
+- **本批最硬的证据**: DocsBot——官方 FAQ 原文 "All supported models are available on every plan through your included AI Credits" + /models 目录实测列出 Claude Opus 5/Sonnet 5/Fable 5/Opus 4.8/4.7（2026-07/06/05 发布档），100 credits/月免费可花在 Claude 上（更大模型扣更多 credits）；Browserbase——官方 docs "Model Gateway" 列 anthropic/claude-sonnet-4-6 示例 + 免费计划 "$5 in tokens" + 官方定价页 "Start free, no credit card needed"，模型以市场价直连价计费零加价，实为"测试/agent 基建免费送 Claude tokens"的最干净案例。
+- **核心洞察**: 免费托管 Claude 在"非纯中转"的开发者工具里极稀缺。绝大多数低代码（Flowise/Langflow/CrewAI/Mastra/n8n/WeWeb）免费档模型全是 BYOK；文档/CMS 的 AI 基本只在付费档（Mintlify/GitBook/Slite）；最大众的三个编码工具（Cursor/Windsurf/Copilot）免费档的 Claude 份额极小且都在黑名单。真正达标的就 DocsBot/Browserbase 两家 + Letta/TalkBerry 两个边缘。
+- **典型 Gate 2 陷阱（下批复用）**: ①"Free"只指平台层（observability/executions/browser time）而模型 BYOK（Mastra/CrewAI/LangSmith/n8n/Flowise/Langflow/Sourcebot）；②免费档只有一个非目标模型兜底（Tempo 默认 GPT-5.4-mini、Voiceflow Starter 锁单模型、VibeMaestro 免费=GPT-OSS 20B）；③模型目录有 Claude 但免费额度不覆盖（Mintlify 10k credits 只给 Pro；Chatbase Hobby 起才有 Anthropic）。检查顺序：先找"hosted/by-key"字样，再看免费档模型白名单。
+- **create.xyz → Anything 改名陷阱**: create.xyz 全站已改叫 "Anything" 且 11 处引用 anything.com（黑名单第 113 行），同产品换名重发命中黑名单即弃——验证时必须抓站点品牌自述，不能只看 URL。
+- **monica.im 判定记录**: 免费 40 次/日基础模型含 Claude 4.5 Haiku 为真且托管，但 10M+ 用户（LinkedIn 自述）命中"大众平台不收录"；运营方 Butterfly Effect (HK) 与中国大陆关联、支付页有区域暂停字样，按约束 3/4 双杀。
+- **未能覆盖**: Reddit 全程 403 无法取一手口碑；WeWeb AIGateway providers 在 VitePress SPA 里无法静态抓取（.md 404）；PearAI pricing JS 墙；solo.build DNS 失效（000）无法评估；Browserbase $5 tokens 月重置 vs 一次性未在公开页钉死（官方 blog 提"monthly"额度模式，仍建议开号复核）。

@@ -25,11 +25,15 @@ affortable.ai
 afrochat.app
 agensi.io
 agent-pay.ai
+agenta.ai
 agentaigateway.com
+agentcash.dev
 agentclaw.now
 agentdeals.dev
 agentled.fr
+agentman.ai
 agentmira.io
+agentpay.ai
 agentpay.com
 agentpay.la
 agentpay.me
@@ -44,6 +48,7 @@ agentsea.com
 agentsky.dev
 agentuity.com
 agentuity.dev
+agentx.so
 agnes-ai.com
 agnic.ai
 agnic.id
@@ -122,6 +127,7 @@ amy.vc
 amzmate.top
 anakin.ai
 anannas.ai
+animaapp.com
 antbase.ai
 anthropic.com
 anvat.app
@@ -144,9 +150,12 @@ apidog.com
 apiflux.ai
 apiflux.io
 apihub.io
+apimaster.ai
 apimatic.io
+apipick.com
 apipod.ai
 apisrouter.com
+apito.ai
 apitoken.sale
 apivale.com
 apixo.ai
@@ -154,11 +163,13 @@ apiyi.com
 apodex.ai
 app.screenz.ai
 appaca.ai
+appcosmosai.com
 applaunchflow.com
 appsec.fi
 aprilseries.lat
 arcee-ai-2025.webflow.io
 arcee.ai
+archtools.dev
 arena.ai
 argutum.com
 argy.cloud
@@ -198,6 +209,7 @@ b.ai
 backplain.com
 badtheorylabs.com
 baduz.com
+banani.co
 bandelbanget.xyz
 bankr.bot
 bardeen.ai
@@ -216,11 +228,14 @@ bepurple.ai
 berget.ai
 beta.kailaido.com
 biblegames.xyz
+bind.ai
 bineric.com
 bito.ai
 blackbox.ai
 blaxel.ai
+blaze.ai
 blazeapi.org
+blazesql.com
 blink.new
 blip.ai
 blockrun.ai
@@ -240,6 +255,7 @@ brandbrahma.com
 bravo.ai
 breezeclaw.com
 brianni.co
+briefer.cloud
 browserbase.com
 browserforge.ai
 bubble.io
@@ -288,12 +304,14 @@ chathawk.co
 chathub.gg
 chatlabsai.com
 chatlily.ai
+chatling.ai
 chatlyai.app
 chatnanos.com
 chatperone.com
 chatplayground.ai
 chatprovider.org
 chats-llm.com
+chatthing.ai
 chattier.dev
 chatx.ai
 chatzima.com
@@ -349,6 +367,7 @@ cloud.google.com
 cloudcoding.ai
 cloudferro.com
 cloudflare.com
+clusy.io
 cochat.ai
 cocobox.io
 codacy.com
@@ -362,6 +381,7 @@ codeclimate.com
 codefactor.io
 codeflash.ai
 codegateway.dev
+codegen.com
 codegiant.io
 codegpt.co
 codehawk.ai
@@ -405,6 +425,8 @@ corcel.io
 core.today
 core42.ai
 cortecs.ai
+cosine.dev
+cosine.sh
 cosmicjs.com
 costbench.com
 costlyinfra.com
@@ -442,9 +464,11 @@ danubeai.com
 daoxe.com
 databricks.com
 databutton.com
+datalab.to
 datastudios.org
 dax.studio
 dazbog.ai
+ddshub.cc
 decidi.ai
 deepest.app
 deepgram.com
@@ -452,6 +476,7 @@ deepinfra.com
 deepsource.com
 defapi.io
 definable.ai
+definite.app
 defog.ai
 denvermobileappdeveloper.com
 derouter.ai
@@ -486,6 +511,7 @@ dos.ai
 dosu.ai
 dosu.dev
 dough.id
+dragonchat.cz
 dria.co
 duck.ai
 duet.so
@@ -515,6 +541,7 @@ elitecoders.ai
 ellipsis.dev
 elvean.app
 emailajent.com
+embercloud.ai
 emergent.sh
 empiriolabs.ai
 enfer.ai
@@ -526,6 +553,7 @@ entelligence.ai
 enter.converge.ai
 enter.pro
 epho.io
+equals.com
 essaydone.ai
 eternaaihealth.com
 eupresa.ia.br
@@ -599,10 +627,12 @@ freellmplayground.com
 freemodel.dev
 freemodels.ai
 freeopen.ai
+freeplay.ai
 freetheai.xyz
 freetokenfaucet.com
 friendli.ai
 frogapi.app
+frogbot.ai
 frontierbase.io
 fuzana.com
 g0i.ai
@@ -637,6 +667,7 @@ getlilac.com
 getmaxim.ai
 getmerlin.in
 getmocha.com
+getmodel.ai
 getmunin.com
 getsotto.ai
 getspine.ai
@@ -689,6 +720,7 @@ gwdg.de
 hackwithclaude.com
 haimaker.ai
 hanzo.ai
+happycapy.ai
 harden.center
 harpa.ai
 helicone.ai
@@ -696,12 +728,15 @@ helixmind.online
 helyxai.space
 hetzner.com
 heurist.ai
+hex.tech
 heyhalo.app
 hillnote.com
 hitoku.me
 hix.ai
 hixx.ai
 hnsignals.com
+holagpt.ai
+holagpt.com
 holysheep.ai
 honeyhive.ai
 hontoni.vn
@@ -713,6 +748,7 @@ hotbot.com
 hpc-ai.com
 hq.zone
 huggingface.co
+humanloop.com
 hurtle.site
 hybridfusion.eu
 hydron.sh
@@ -767,6 +803,7 @@ jetpack.com
 jiekou.ai
 jitblox.com
 joka.work
+julius.ai
 juma.ai
 jupid.ai
 justsimple.chat
@@ -812,10 +849,12 @@ kizeai.com
 klausai.com
 klikqris.com
 klowi.io
+klu.ai
 kluster.ai
 klymentiev.com
 knowledgework.ai
 kodezi.com
+kodu.ai
 kombai.com
 korbit.ai
 korvo.xyz
@@ -834,6 +873,7 @@ langchain.com
 langdb.ai
 langdock.com
 langflow.org
+langtail.com
 langwatch.ai
 lapakvip.com
 latenode.com
@@ -889,7 +929,9 @@ longday.io
 loomlay.com
 lorka.ai
 lovable.dev
+lpcosmosai.com
 lumenfall.ai
+lunary.ai
 lutra.ai
 lyceum.technology
 lyzr.ai
@@ -927,6 +969,7 @@ medows.ai
 meganova.ai
 meingpt.com
 memmy.bot
+mendable.ai
 merge.dev
 mergegateway.ai
 mergegateway.com
@@ -986,6 +1029,7 @@ multipleai.dev
 multiplechat.ai
 murmell.com
 mutable.ai
+myaskai.com
 mybacklinks.app
 mybodytype.net
 myninja.ai
@@ -1020,6 +1064,7 @@ neuralwatt.com
 neurochain.ai
 nevel.ai
 nevermined.ai
+nevermined.io
 nexchat.akashdev.me
 nexgate.app
 nexos.ai
@@ -1092,6 +1137,7 @@ onelynk.education
 onepard.com
 onera.chat
 oneshotapp.io
+onlook.dev
 oort.ai
 oortech.com
 openapis.online
@@ -1107,6 +1153,7 @@ openlegion.ai
 openmodel.ai
 openrelay.inc
 openrouter.ai
+openserv.ai
 opentoke.com
 opera.com
 operaneon.com
@@ -1149,12 +1196,16 @@ parasail.io
 parea.ai
 patched.codes
 pateway.ai
+payai.network
 paygo.network
 payless.chat
+pearai.com
+pendra.ai
 periskop.ai
 perkos.xyz
 personalassistantdeploy.com
 perspektiv.ai
+pezzo.ai
 phala.network
 photon.codes
 piapi.ai
@@ -1168,6 +1219,7 @@ pioneer.ai
 pixic.ai
 plai.chat
 planmysaas.com
+plasmic.app
 platvo.com
 pneuma.computer
 pocodot.com
@@ -1219,6 +1271,7 @@ qolaba.ai
 qrblox.com
 qu.ai
 quadcode.ai
+quadratic.ai
 quadratichq.com
 quantumvick.com
 quatarly.cloud
@@ -1257,6 +1310,7 @@ requesty.ai
 resayil.io
 resetdata.com.au
 respcode.com
+respell.ai
 retune.so
 reverie.ai
 reverie.app
@@ -1284,6 +1338,7 @@ routesme.online
 routing.run
 routing24.com
 rowboatlabs.com
+rows.ai
 rows.com
 rube.app
 rubii.ai
@@ -1354,6 +1409,7 @@ smartaipi.com
 smartresearch-ai.com
 smythos.com
 snapser.com
+snowflake.com
 snowgoose.app
 softgen.ai
 softr.io
@@ -1363,6 +1419,7 @@ sourceai.dev
 sourcebot.dev
 sourcegraph.com
 sourcery.ai
+sourcetable.com
 sovereignfirm.com
 sozin.ai
 spawned.com
@@ -1389,6 +1446,8 @@ studybuddy.rest
 subconscious.ai
 subconscious.dev
 subconscious.mintlify.app
+subframe.com
+submodel.ai
 sup.ai
 supa.works
 supademo.com
@@ -1505,6 +1564,7 @@ typewise.app
 typingmind.com
 uai.sh
 ubik.studio
+uizard.io
 umans.ai
 unbottled.ai
 uniclaw.ai
@@ -1528,12 +1588,14 @@ usetokenless.com
 usplus.ai
 utoronto.ca
 uvc.lol
+uxpilot.ai
 v0.dev
 vaaya.ai
 valorgpt.com
 valueapi.ai
 valyu.ai
 valyu.network
+vanna.ai
 vany.ai
 vapi.ai
 vectara.com
@@ -1586,6 +1648,8 @@ wavespeed.ai
 wayflow.build
 weavemind.ai
 webcatalog.io
+webcrumbs.ai
+webcrumbs.org
 weweb.io
 whatthediff.ai
 whilio.com
@@ -1600,8 +1664,10 @@ withreload.com
 wordware.ai
 workik.com
 worldclaw.ai
+wren.ai
 writersbrew.app
 writingmate.ai
+wysor.io
 x402-gateway.com
 x402engine.app
 x5lab.dev
@@ -1637,6 +1703,7 @@ zero.xyz
 zerocoder.com
 zeroregai.com
 zerotwo.ai
+zerve.ai
 zetadeck.com
 zite.com
 zoer.ai

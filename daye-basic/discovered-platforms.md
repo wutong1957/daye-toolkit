@@ -82,6 +82,7 @@ This file tracks all platforms discovered across batches to avoid duplicates.
 | 20 | Arcee AI | arcee.ai | 2026-08-26 | 2026-08-13 beta 宣称加卡即得 `$5` API credits，目录列 `zai-org/glm-5.2` 与 `moonshotai/kimi-k3`；Arcee AI, Inc./$24M Series A。文案限 “signs up today”，当前是否仍有效、到期日和 payment-method allowlist 均未知。 |
 | 20 | Zro by MoonMath | zro.moonmath.ai | 2026-08-26 | API ID `glm-5.2`/`kimi-k3`，Product Hunt code `PRODUCTHUNT` 曾给首 100 用户一月 Pro；MoonMath AI Ltd./以色列/$21M seed。名额是否耗尽、是否绑卡与 Dodo merchant methods 均未确认，offer risk High。 |
 | 20 | Subconscious | subconscious.dev | 2026-08-26 | 官方 “Try our API for free / no credit card” 与 hosted `subconscious/glm-5.2`；Subconscious Systems Technologies, Inc./MIT 团队/多家投资人。但 trial 金额、周期与 GLM eligibility 未公开，Clerk 又显示 `free_trial_requires_payment_method:true`，支付后端/allowlist 不明。 |
+| 21 | Charm Hyper | charm.land | 2026-08-26 | 官方 live `/v1/models` 列 `glm-5.2` 与 `kimi-k3`，Free 计划每月刷新 100 Hypercredits（1 credit=5¢，名义约 `$5/月`）；邮箱/Google/GitHub、无初始绑卡，Charmbracelet, Inc./美国/$6M 融资。仍缺登录后实测，尚未证明 Free credits 可用于任一目标模型，具体 free-model allowlist 未公开；Stripe checkout 也未披露是否启用 Alipay、WeChat Pay 或 UnionPay。 |
 
 ## Excluded Platforms
 
@@ -230,6 +231,18 @@ This file tracks all platforms discovered across batches to avoid duplicates.
 | GoesAI | goesai.com | Gate 2+1 失败：多语言支持页真实，但无免费档措辞、模型目录无法验证 |
 | Xpersona | xpersona.co | Gate 2 失败：前沿模型目录真实（Claude Fable 5/GPT-5.6，"50% cheaper"），但预付 $2 起、$20/月起纯付费 |
 | Umans AI | umans.ai | Gate 2 失败：印度，OpenAI/Anthropic 兼容 API（umans-glm-5.2、umans-kimi-k3），AWS Marketplace 按量付费（1 credit=$1），无免费 credits |
+| G0I | g0i.ai | Batch 21 Gate 2 当前失败：live `/v1/models` 有 Claude Fable 5/Opus 4.6–4.8、GLM-5.2/5.3、Kimi K3，但官方 FAQ 明示 “No” automatic free trial、new accounts start without active access / no automatic token allowance；community voucher 不保证。`lifetime_free`/`trial` 后端计划均 `public:false`，旧 PDF 与第三方 2 小时/100K 宣传不能推翻当前证据。另支付仅 NOWPayments crypto/Telegram invoice，实体、创始人和司法辖区不明，风险 High。 |
+| Auriko | auriko.ai | Batch 21 Gate 2 失败：14 天 no-card trial 仅覆盖 Pro routing/platform features；官方 billing 说明推理需按 provider token price 购买 prepaid credits，BYOK 亦可，未承诺固定 hosted target-model 免费余额。 |
+| DInference | dinference.com | Batch 21 Gate 2 失败：官方目录的 GLM-5/4.7 已过“任一 GLM”模型门槛，但当前页仅称 no card required，未公布自动到账或固定免费额度；因此无法建立零成本目标模型路径。 |
+| Jiekou | jiekou.ai | Batch 21 命中约束 2：官方 billing FAQ 明确允许 Alipay。 |
+| Kenari | kenari.id | Batch 21 Gate 2 失败：无固定目标模型免费余额；top-up 仅使用印尼国内 QRIS，另有全球支付可达性限制。 |
+| ModelisHub | modelishub.com | Batch 21 Gate 2 + 约束 2：官方 pricing 为预付兑换码/按 token 计费，无官方免费额度；明确为中国大陆用户提供 Alipay/WeChat 兑换。 |
+| SCX AI | scx.ai | Batch 21 Gate 2 失败：无公开免费试用或 credits，只有销售/usage pricing。 |
+| QH AIGC | qhaigc.net | Batch 21 Gate 2 失败：官方为 pay per token 或 subscription，无目标模型免费配额。 |
+| Crusoe Cloud | crusoecloud.com / crusoe.ai | Batch 21 Gate 2 失败：GLM-5.2 为按 token 收费，未发现公开推理 credits/trial；`crusoe.ai` 已在避让清单，品牌别名合并。 |
+| Neon AI Gateway | neon.com | Batch 21 Gate 2 失败：AI Gateway 需付费 Launch/Scale plan；所谓 free-beta inference 仍被付费 plan 门槛锁定。 |
+| Callio | callio.dev | Batch 21 类型/Gate 2 失败：Free plan 的 500 requests/月是通用 API proxy sandbox 请求，不是平台托管 Claude/GLM/Kimi 推理 credits。 |
+| TokenRouter Kimi K3 free promo | tokenrouter.com | Batch 21 当前 Gate 2 失败且命中既有 apex：旧社区帖宣称 `moonshotai/kimi-k3-free`/50M tokens，但 live free 路由已 404，当前 `moonshotai/kimi-k3` 为 $1.50/$7.50 每 1M tokens 的 pay-as-you-go；`tokenrouter.com` 已在避让清单。 |
 | HPC-AI | hpc-ai.com | Gate 2 失败：新加坡 Colossal-AI 系 GPU 租赁（B200/H200）+ 充值返点（最高 12%），非目标模型免费档 |
 | Ambient | ambient.xyz | 区域失败：旧金山团队，GLM 5.1/5.2 + Kimi K2.6/K2.7 目录真实但无免费 API 档 |
 | CoralBricks | coralbricks.ai | 区域失败：Redmond WA，创始人 Hitesh Jain，2025-07 成立，非本 lane 目标区域 |
@@ -377,3 +390,14 @@ This file tracks all platforms discovered across batches to avoid duplicates.
 - **严格避重案例**: `api.treerouter.ai` 命中已避让 apex `treerouter.ai`；HackWithClaude 明示使用 LapakVIP/BandelAI 上游；`pricepertoken.com` 仅为资讯目录；`fableapi.app` 有 zh-CN locale。四者均不得包装成新发现。
 - **验证边界**: 本批未注册账号、未创建 API key、未实际扣赠金调用目标模型，也未进入登录后的 merchant checkout；结论均限于 2026-08-26 可访问的官方公开页面/API/frontend assets。
 - **avoid-domains.txt 升级**: 汇总四路新遇到的产品、子域、运营品牌与上下游别名后达到 1634 条唯一 apex/独立产品域名；剔除价格资讯、新闻和无关公司背景来源，保持小写、排序、无重复、无路径。
+
+## Batch 21 Notes
+
+- **避让基线**: 从 Batch 20 的 1634 个权威 apex/独立产品域名出发，合并 tracker host/alias 得到 1688 条临时筛选集（SHA-256 `825276f4c0ffcfbd585b9768e38f27cc5f96fe10e7931d0a93bcf2e997daa99d`）；搜索前先做 apex、产品品牌、运营品牌与上游依赖去重。
+- **本批结论**: 新发布、model catalog、regional、SaaS/agent 四路并行并辅以 live endpoint/frontend bundle 复核；严格结果为 **0 个正式通过、1 个 Provisional、12 个新增 Excluded 记录**。唯一值得后续账号级核验的是 Charm Hyper；不为满足每批 5–7 个目标而放宽支付或免费覆盖门槛。
+- **Charm Hyper 证据链**: live `https://hyper.charm.land/v1/models` 确认 `glm-5.2` 与 `kimi-k3`；credits/billing/FAQ 三处确认 Free 默认计划每月刷新 100 Hypercredits，1 Hypercredit=5¢，名义约 `$5/月`；邮箱密码、Google/GitHub，无初始电话/KYC/绑卡；Charmbracelet, Inc. 位于美国，2019 年由 Christian Rocha/Toby Padilla 创立，2022 年获 Gradient Ventures 领投 `$6M`。但未登录实测 Free credits 是否可用于任一目标模型，具体 free-model allowlist 未公开；Stripe checkout 也未披露是否启用 Alipay、WeChat Pay 或 UnionPay，故采用与 cto.new/Magic Patterns 一致的 Provisional 标准。
+- **G0I 新旧证据冲突**: 当前 official FAQ/frontend 明确写 `No` automatic free trial、new accounts have no automatic token allowance；`/api/billing/pricing` 的 `lifetime_free` 和 `trial` 均 `public:false`，Claude 目录还明确 Pay-As-You-Go only。因此旧 PDF、营销 badge 以及第三方“2 小时/100K tokens”宣传不构成现行稳定免费权益。live catalog 虽有 Claude/GLM/Kimi，仍按 Gate 2 排除。
+- **TokenRouter 促销失效**: 搜索结果与社区帖曾宣传 `moonshotai/kimi-k3-free`/50M free tokens，但当前官方 free URL 404、model index 仅保留 paid `moonshotai/kimi-k3`，按 $1.50/$7.50 每 1M tokens 计价；历史促销不按当前免费权益收录，且该 apex 早已避让。
+- **典型排除**: Auriko 的 no-card trial 不含托管推理余额；DInference 已过“任一 GLM”模型门槛但未公布自动免费额度；Jiekou/ModelisHub 明确支持 Alipay 或 WeChat；Kenari 无固定免费余额且仅 QRIS 国内轨道；SCX/QH AIGC/Crusoe/Neon 均无可达的零成本目标模型路径；Callio 免费的是 proxy 请求而非模型推理。
+- **验证边界**: 本批未创建候选账号、未生成 API key、未实际扣免费额度调用模型，也未进入登录保护的 checkout。所有注册、免费与支付结论限于 2026-08-26 的公开页面、live API 和 frontend assets；Stripe/NOWPayments 等处理商能力不被当作 merchant 实际启用方式的证明。
+- **avoid-domains.txt 升级**: 新增 12 个排除候选、Charm Hyper，以及运营方/品牌别名 `charm.sh`、`palebluedot.ai`、`ramp.com` 后达到 **1649** 条；继续保持小写、排序、唯一、无路径、无 parent/child collisions，新闻、价格目录和无关占位域不进入权威避让表。

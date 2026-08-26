@@ -181,6 +181,7 @@ atxp.chat
 atxp.email
 augmentcode.com
 aura.ai
+auriko.ai
 autoblocks.ai
 avalai.info
 avalai.ir
@@ -254,6 +255,7 @@ bytecatcode.org
 bytez.com
 cabina.ai
 callio.ai
+callio.dev
 callmissed.com
 calstudio.com
 canopywave.com
@@ -269,6 +271,8 @@ centia.io
 cerebras.ai
 chainhub.tech
 charactergateway.com
+charm.land
+charm.sh
 chat-data.com
 chat-o.chat
 chat.helpedby.ai
@@ -418,6 +422,7 @@ crossmodel.ai
 crowdai.io
 crushon.ai
 crusoe.ai
+crusoecloud.com
 ctgt.ai
 cto.ai
 cto.new
@@ -467,6 +472,7 @@ diffui.ai
 dify.ai
 digger.lol
 digitalocean.com
+dinference.com
 dinobase.ai
 directus.io
 display.dev
@@ -599,6 +605,7 @@ friendli.ai
 frogapi.app
 frontierbase.io
 fuzana.com
+g0i.ai
 gab.ai
 gaia.domains
 gaianet.ai
@@ -757,6 +764,7 @@ jarvisclawglobal.com
 jenova.ai
 jetbrains.com
 jetpack.com
+jiekou.ai
 jitblox.com
 joka.work
 juma.ai
@@ -775,6 +783,7 @@ kastra.ai
 kayaai.ir
 kelet.ai
 kelviq.com
+kenari.id
 keyplex.ai
 keywordsai.co
 kezmos.com
@@ -954,6 +963,7 @@ mocha.ai
 moclaw.ai
 modal.com
 modelhub-api.com
+modelishub.com
 modeloc.com
 modeloracle.com
 modelplane.dev
@@ -997,6 +1007,7 @@ nebius.com
 nebul.com
 necto.co
 neocloudapi.com
+neon.com
 neonblue.ai
 neorouter.stage.in
 nerq.ai
@@ -1127,6 +1138,7 @@ p0.systems
 packyapi.com
 pacmanai.com
 pagetochat.com
+palebluedot.ai
 palix.ai
 palmier.io
 panels.ai
@@ -1198,6 +1210,7 @@ pydantic.dev
 pythagora.ai
 qa.tech
 qawolf.com
+qhaigc.net
 qnaigc.com
 qoder.ai
 qoder.com
@@ -1218,6 +1231,7 @@ qxlabs.com
 ragnerock.com
 rails-agent.com
 railwail.com
+ramp.com
 rauno.ai
 ravenlabs.studio
 raycast.com
@@ -1295,6 +1309,7 @@ saymade.com
 scaleway.com
 sciclaw.ai
 scribehow.com
+scx.ai
 searchcouncil.ai
 seek.ai
 seeweb.it

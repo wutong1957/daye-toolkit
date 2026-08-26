@@ -57,6 +57,9 @@ This file tracks all platforms discovered across batches to avoid duplicates.
 | 15 | VoltageGPU | voltagegpu.com | 2026-08-24（边缘：api.voltagegpu.com/v1/models 确认 GLM-5.2-TEE $2.3125/$7.3075 与 Kimi-K3-TEE $5.55/$27.75 全部 confidential_compute；⚠️ 无条件免费额度仅覆盖 Qwen3-32B-TEE（3 条匿名+50 条/月），能覆盖 GLM/Kimi 的 $5 额度需推荐码，且官方 /pricing JSON-LD 自认"There's no unconditional free trial"→注册难度 Hard；VOLTAGE EI/SIREN 943 808 824 00016/法国 Solaize/2025 年→中风险） |
 | 18 | GreenPT | greenpt.ai | 2026-08-26（荷兰乌得勒支 GreenPT B.V.，2025 年成立，CEO Robert Keus、CTO Cas Burggraaf，EU 数据中心/100% 可再生能源/AIC4NL 成员；官方"every new account starts with a 14-day free trial, no credit card required"（含 API 语境，见 use-greenpt-in-claude-code 页），API-only 订阅档 Free，docs 订阅页"Every plan includes a 14-day free trial"；⚠️ €5 API credits 仅第三方(felloai)提及未见官方原文、"no card"与注册流"tiny test charge"措辞矛盾→注册 Moderate；托管 glm-5.2 €1.10/€4.40 + kimi-k3 €3.30/€16.50（无 Claude，纯 open-weight）→风险 Low-Medium） |
 | 18 | FastRouter | fastrouter.ai | 2026-08-26（注册即赠"Millions of tokens"免费 credits、官网明示"No credit card required"，Starter"Free forever"档（1 BYOK key/1M 请求每月），$0 模型加价；目录实测含 kimi-k3 + claude-fable-5/opus-5/sonnet-5（GLM 最高 glm-5/5.1 无 5.2）；⚠️ ToS 免费 trial credits 30 天过期、:free 路由需付费余额>$1、ToS 实体"Ai.tech Ltd"注册地未披露、团队印度(Hyderabad)为主→中风险） |
+| 18 | AIWave | aiwave.live | 2026-08-26（⭐本批最强：模型目录 aiwave.live/models 确认 GLM-5/5.1/4-Flash + Kimi K2 托管，blog 覆盖 Kimi K2.5/K2.6/K3 与 DeepSeek V4；FAQ 官方原文"register with email, and get $0.20 starter credit. Your API key is available immediately"；⚠️ 免费额度三处口径不一——FAQ $0.20 vs changelog 横幅"Get $1 starter credits" vs PH/Reddit 宣传 $5，付费最低充值 $5；beta 上线 2026-06-01、网站 06-23（窗口内），域 2026-06-07 注册（RDAP）；全英文站、API 新加坡区、Visa/MC/Amex/PayPal/Apple/Google Pay 无中国支付、邮箱/GitHub/Discord 注册无 KYC→注册 Easy；ToS 受香港法律管辖且支付伙伴仅名"Waffo Pancake"（HK PSP）、无法律实体具名、约 226 篇 SEO 风格博客、与多家 AIWave 公司撞名→风险 Medium–High） |
+| 18 | ChinaAPI | chinaapi.ai | 2026-08-26（目录确认 GLM-5.2/5.1 + Kimi k2.7/k2.6 + Qwen3.7-max/plus/flash + DeepSeek-v4 + Seedream/Seedance/Hailuo/Kling 图像视频；官方首页"Register free ... receive $2 API credit"—guides 页又写 $1（口径不一）；ToS 2026-07-13 确认"new accounts may receive promotional trial Credits"；域 2026-06-16 注册；全英文+9 语言 locale（ja/ko/th/vi/ru/id/pt-br/es/fr）、/zh 404；充值走 redemption code（邮件/Telegram/WhatsApp 购买）+  dashboard 钱包兑换，在线卡支付未开放，无中国支付方式；实体 ApexNodes (Hong Kong) Limited 于 ToS+隐私政策具名→风险 Medium；注册 Easy（邮箱即得 $2 credit）） |
+| 18 | ChinaModelAPI | chinamodelapi.com | 2026-08-26（边缘：首页标题列 Qwen3.8/DeepSeek-V4/GLM-5.3 旗舰（2026-08-14 发布）+ Kimi K3，生产 ID glm-5.2/glm-5.1 $1.40/$4.40 每 1M；唯一免费福利为 waitlist 门槛的免费 trial tokens（"Join our waitlist for exclusive early access, founding-member pricing, and free trial tokens"）且非自助发放；付费 Starter $9.9/Pro $99/Business $999/Enterprise $9,999 为一次性购买（30%/50% token bonus 属充值匹配非免费）；支付 USDT/USD1 无卡（"no credit card required"）；域 2026-05-06 注册（Realtime Register B.V.，略早于窗口但 presale 活动 7 月起在窗口内）→注册 Hard（waitlist）；无实体/创始人可查、自述与 Zhipu/DeepSeek/Moonshot 无官方关联→风险 High） |
 
 ## Excluded Platforms
 
@@ -186,6 +189,18 @@ This file tracks all platforms discovered across batches to avoid duplicates.
 | Moark | moark.com | 命中约束 1：docs 含中文锚文本，疑似中国实体/面向中文市场 |
 | CrofAI | crof.ai | 证据不足：HQ 未披露；韩国 Jeonju 的 Croft AI 为农业 AI 大概率无关 |
 | AIHub Korea | aihub.or.kr | 类型失败：韩国政府数据集平台（aihubshell + API key 仅用于数据下载），无 LLM 模型 API/免费试用 |
+| WanAPIs | wanapis.com | 命中约束 1：GitHub 简介英文（api-evangelist/wanapis, created 2026-05-27）指向真站，但首页为中文「AI API 中转站与 OpenAI 兼容网关」「国内可用线路」；目录含 claude-opus-5 + kimi-k3 |
+| AIAPI.world / glm5api.com | aiapi.world / glm5api.com | 双杀：Claude Opus 5 + GLM + Kimi 且"start with free credits / no credit card required"，但 (a) 约 2025-12 上线超出 90 天窗口，(b) /zh 完整中文版 200 OK + glm5api.com 语言切换器含 中文/繁體中文 → 命中约束 1 |
+| AI.cc | ai.cc | 命中约束 1：300+ 模型含 Claude/GLM 且"Free For A Limited Time! Register Now! Get Free Tokens Instantly"，但全站有中文语言切换 → 排除（先例：OpenModel/FlowBarAI） |
+| Tokeness | tokeness.io / tokeness.ai | 命中约束 1 + Gate 2 未验证：英文门面但为 New API 框架中转（JS 包自述"基于 New API 开发"、营销文案自称"API 中转站/稳定中转"），内置完整简/繁中文及多语言文案；⚠️ 免费额度仅存管理端框架配置项（"New User Quota/Initial quota given to new users/Inviter Reward"），无公开证据显示实际配置了免费额度；ToS/隐私页为 JS 壳无法核验实体；域 tokeness.io 2026-06-03 / tokeness.ai 2026-08-24 注册（均在窗口内） |
+| unlimited.surf | unlimited.surf | 无法验证：自称免登录直冲 Claude/GPT/Gemini/DeepSeek 旗舰的中转网关，2026-08-26 实测 HTTP 522（Cloudflare origin 超时），OpenBox 社区注释亦自认"实测源站 522 超时，存活存疑"；第三方聚合网关非官方免费层 |
+| morphllm.com | morphllm.com | 无法验证：全站被 Vercel Security Checkpoint 拦截（HTTP 429），不可达 |
+| kimi-k2.org | kimi-k2.org | 类型失败：Kimi 官方营销/联盟推广站（对比 platform.kimi.ai），非托管中转，不提供 API 服务 |
+| kimik2ai.com | kimik2ai.com | 类型失败：Kimi 定价信息站（引用 platform.kimi.ai），非中转平台 |
+| MODELOC | modeloc.com | 命中约束 1：首页「模型可信度 + 算力平台」默认中文（有 中文/English/日本語 切换） |
+| Aion Labs | aionlabs.ai | Gate 1 失败：/api/v1/models 仅 aion-labs/aion-2.0（自研 DeepSeek V3.2 角色扮演变体），无任何 Claude/GLM/Kimi；"Request Access" 门槛 |
+| OpenBox 中转条目（micu/sssaicode/packy/omniakey/kapibala/cctq/bytecat 等） | micuapi.ai / sssaicode.com / packyapi.com / omniakey.com / kapibala.asia / cctq.ai / bytecatcode.org / ... | 命中约束 1：新目录站 openbox-nav.pages.dev（Morningstar202604/OpenBox, created 2026-08-25，280+ 免费 AI 资源）中 relays 类目条目几乎全为中文付费中转站（「老牌高缓存口碑中转」「新站 oneman 中转」「New API 架构」「协议逆向方案」）→ 逐条排除，目录仅作线索源使用 |
+| ChinaAPI 镜像/近似域名 | chinaiapi.com / chinaapi-ru.com / chianapi.com | 去重留档：chinaiapi.com 301 至主站、chinaapi-ru.com 俄语镜像、chianapi.com 不可达——同一产品域名变体，避免后续批次重复发现 |
 
 ## Batch 2 Notes
 
@@ -267,3 +282,15 @@ This file tracks all platforms discovered across batches to avoid duplicates.
 - **区域筛选的硬现实（如实记录）**: 拉美/非洲/中东/东南亚/南亚本地 API 中转在搜索与 models.dev 全库（200 providers）交叉后，能同时过 Claude/GLM/Kimi 门槛 + 免费档门槛的区域实体屈指可数，且大多数已在 avoid-domains.txt 或 prior batches 覆盖（Kenari/Sakura/UserLocal/Magalu/Maritaca/Siam.ai/FPT Cloud/AICredits/OlaKrutrim/E2E/getmerlin/AICompute 等）。本 lane 报告的 22+ 条过滤日志即筛选密度证明；0-2 个达标的薄批次结果与 Batch 19/20/22 先例一致，不做人为填充。
 - **models.dev 全库交叉分析**: 4.3MB/200 providers 解析后，同时含 claude/fable + glm + kimi 键且非黑名单的 provider 约 40 家，其中区域 TLD/实体命中的只有 Kenari（已在黑名单）；greenpt/fastrouter/evroc/cortecs/ambient/coralbricks/lilac/meganova/xpersona/daoxe 等均通过该口径进入本 lane 验证队列。
 - **未能覆盖的方法学限制**: Reddit/HN 全程 403 无一手口碑；felloai.com 与多条 Cloudflare 挑战站无法静态抓取；cortecs.ai、jalapeno-cloud.ai、docs.greenpt.ai 部分子页为 Next.js JS 渲染，靠 flight-data 提取与 web_search 摘要补证；所有"免卡"结论均按官方公示措辞采信，无人真正注册到 dashboard 证实 €5 赠金与 :free 路由阈值。
+
+## Batch 18 Notes (Lane A — New-Launch Relays)
+
+- **lane 范围与分工**: batch18 四路并行，本 lane A = 近 90 天窗口（2026-05-27 至 2026-08-26）内新发布的 AI API 中转/网关/聚合平台，须同时过 Gate 1（Claude/GLM/Kimi 任一）+ Gate 2（任何形式免费福利），并受约束 4 排除主流平台。线索源：Product Hunt 每日页（hunted.space 解析）、HN Show HN（Algolia API numericFilters created_at_i>1748217600,<1785110400）、GitHub created:>2026-05-25 仓库扫描、三个 awesome 目录站（mnfst/awesome-free-llm-apis、freellm.net、OpenBox）。
+- **收录 3 家，全部为边缘过线**: AIWave / ChinaAPI / ChinaModelAPI 两硬门均过但各有红旗——三家都是 2026 年 5–8 月新注册域名（06-07 / 06-16 / 05-06），免费福利均带附加条件或证据缺口（见下），运营方年轻或匿名。风险评级 Medium / Medium / High。
+- **免费额度口径不一致清单（本批最重要的红旗，按"报告矛盾而非采信有利解读"处理）**: AIWave——FAQ 官方原文 "$0.20 starter credit" vs changelog 全站横幅 "Get $1 starter credits" vs PH/Reddit 宣传 "$5 free credits"，付费最低充值 $5（未执行真实注册，实际发放额未知）；ChinaAPI——首页 "$2 API credit" vs guides 页 "$1"；ChinaModelAPI——免费 trial tokens 仅经 waitlist 且未公示金额/兑现机制。此类不一致在 Batch 15 的 HostYourAI/LLMGraph/UomiRouter 上有同样先例。
+- **约束合规说明**: 三家均为英文站点、无 zh locale（ChinaAPI 查过 /zh、/zh-cn、/zh-CN 均 404；ChinaModelAPI 同理）；支付渠道 Visa/MC/Amex/PayPal/Apple/Google Pay、兑换码（无在线卡）、或 USDT——无微信/支付宝/银联；无 .cn 域名、无大陆实体、无中国手机号要求。注册难度 Easy / Easy / Hard（waitlist）。
+- **验证强度说明（如实记录）**: 三家均未执行真实注册——"无卡"/"免费额度"均为官方公示措辞采信；待账号复核项：AIWave 实际发放金额（$0.20 vs $1 vs $5）、ChinaAPI $2 credit 是否可真花在 GLM/Kimi 上（redemption-code 兑付流程）、ChinaModelAPI waitlist 免费 token 是否兑现。
+- **HN/GitHub 窗口扫描取得率为零（如实记录）**: HN Show HN 窗口全量扫描与 GitHub created:>2026-05-25 全部相关关键词扫描未发现任何合格托管中转——命中的均为自托管/BYOK 工具（OpenGem 自托管 Google 账号网关、Millwright Rust 路由器、Phlox-GW 开源、Windows-Copilot-API、key-router、openai-compatible-gateway、new-api fork（中文）、UrunAI 本地 CLI、codex-router 等），Gate 1 或类型不达标。结论：窗口内新发布的合格托管中转集中于商业建站（本批三家）而非社区开源发布。
+- **目录站交叉结果**: OpenBox（created 2026-08-25）relays 类目全部 8 条为中文付费中转站→逐条排除（micuapi/sssaicode/packyapi/omniakey/kapibala/cctq/bytecatcode）；mnfst/awesome-free-llm-apis（data.json 16 家）新条目 Z AI 指向 open.bigmodel.cn（大陆官方）→排除；freellm.net（31 家）全为主流平台；cheahjs/free-llm-api-resources 仓库 GitHub API 返回 None（疑似改名/封禁）跳过。
+- **Reddit 限制**: Reddit JSON/网页全程 403，AIWave 的 r/huggingface（1uouyeo）与 r/SideProject（1uorgrp/1uqmwlt）推广帖无法一手核验；Product Hunt 具体上线日期经 hunted.space 每日页仅能部分解析（每页 regex 只捕获前 ~7–20 条）。AIWave 窗口判定以 changelog（beta 2026-06-01、网站 2026-06-23）与 RDAP（2026-06-07）为准。
+- **同产品域名变体排查**: ChinaAPI → chinaiapi.com(301)/chinaapi-ru.com/chianapi.com；AIAPI.world → glm5api.com 落地页；Kimi 生态 → kimi-k2.org（官方营销联盟站）/ kimik2ai.com（定价信息站）均非中转，已排除并加入 avoid 清单。

@@ -72,6 +72,16 @@ This file tracks all platforms discovered across batches to avoid duplicates.
 | 18 | Letta | letta.com | 2026-08-26 | Free 档有 Letta Auto 配额且平台支持 Claude，但官方未证明免费池实际路由到 Claude；公开免费路径又主要强调 BYOK，Gate 2 尚未闭环。 |
 | 18 | TalkBerry | talkberry.ai | 2026-08-26 | 7 天无卡试用与托管 Claude Sonnet 4 有页面证据；但消费产品的付费 checkout/payment-method allowlist 与运营实体均不透明。 |
 | 19 | Agentuity AI Gateway | agentuity.com | 2026-08-26 | 模型与免费硬门已过：$5 starter credits 无卡，managed Anthropic gateway，docs 列 `claude-sonnet-4-5`/`claude-haiku-4-5`，公司透明且 $4M seed；但公开页面未披露充值 checkout/payment-method allowlist，无法明确排除 Alipay/WeChat Pay/UnionPay，暂不进入正式发现表。 |
+| 20 | Vaaya | vaaya.ai | 2026-08-26 | `$2 at signup`、无卡，统一余额明确托管 `anthropic/claude-sonnet-5`、`z-ai/glm-5.2`、`moonshotai/kimi-k3`；GitHub/Google/email，Vaaya Inc./Delaware。赠金到期日与 merchant payment-method allowlist 未公开，无法明确排除中国支付轨道。 |
+| 20 | AnyAPI | anyapi.ai | 2026-08-26 | Free 档 100,000 anyTokens/日、午夜 UTC 重置、无卡；官方模型页将 GLM 5.2 与 Claude Sonnet 4.6 标为 Basic/Start Free。支付仅笼统称 major cards via Stripe + crypto，merchant allowlist、精确 callable IDs 与正式法律实体未闭环，风险 Medium–High。 |
+| 20 | ai& | aiand.com | 2026-08-26 | 新用户 `UNITABETAI` 宣传 `$50` credits，当前目录含 `zai-org/glm-5.2`，日本 ai& Inc./具名创始人/$50M seed；但其为 coupon 而非无卡 redemption code，当前有效性、是否需绑卡及国家相关 Stripe methods 未确认。 |
+| 20 | cto.new | cto.new | 2026-08-26 | Free forever、无卡/API key、daily-reset fair-use；目录列 Claude Opus/Fable 5、Kimi K3、GLM 5.2，Era Technologies Ltd./英国/$5.7M 融资；但 free 文案只承诺 “best value models”，未证明当前目标模型在 free allowlist，结账支付方式只在购买流程显示。 |
+| 20 | Magic Patterns | magicpatterns.com | 2026-08-26 | Free `$0`/100 credits 月度档，平台托管 Claude Opus 5/4.8、Sonnet 5、Fable 5；North Park Labs, Inc./YC W23/$6M Series A。Free-plan Claude allowlist 与 Stripe merchant checkout methods 均未公开。 |
+| 20 | Simtheory | simtheory.ai | 2026-08-26 | 7 天团队 workspace trial 可用全部 features，目录列 Claude Opus/Sonnet 4.6；SIMTHEORY PTY LTD/澳大利亚，已被 Canva 收购。试用需审批、绑卡自动续费，token pool/Premium Token 规则和具体 card allowlist 未公开。 |
+| 20 | Everbot | everbot.cz | 2026-08-26 | Free 0 Kč/5,000 credits 月度档，官方更新列 Claude Opus 4.8/5；Everbot s.r.o./捷克/具名团队并获数千万 CZK 投资。未证明 free credits 可调用 Claude，Stripe 卡品牌 allowlist 未公开。 |
+| 20 | Arcee AI | arcee.ai | 2026-08-26 | 2026-08-13 beta 宣称加卡即得 `$5` API credits，目录列 `zai-org/glm-5.2` 与 `moonshotai/kimi-k3`；Arcee AI, Inc./$24M Series A。文案限 “signs up today”，当前是否仍有效、到期日和 payment-method allowlist 均未知。 |
+| 20 | Zro by MoonMath | zro.moonmath.ai | 2026-08-26 | API ID `glm-5.2`/`kimi-k3`，Product Hunt code `PRODUCTHUNT` 曾给首 100 用户一月 Pro；MoonMath AI Ltd./以色列/$21M seed。名额是否耗尽、是否绑卡与 Dodo merchant methods 均未确认，offer risk High。 |
+| 20 | Subconscious | subconscious.dev | 2026-08-26 | 官方 “Try our API for free / no credit card” 与 hosted `subconscious/glm-5.2`；Subconscious Systems Technologies, Inc./MIT 团队/多家投资人。但 trial 金额、周期与 GLM eligibility 未公开，Clerk 又显示 `free_trial_requires_payment_method:true`，支付后端/allowlist 不明。 |
 
 ## Excluded Platforms
 
@@ -191,6 +201,22 @@ This file tracks all platforms discovered across batches to avoid duplicates.
 | Juma / Team-GPT | team-gpt.com / juma.ai | Batch 19 严格去重排除：`team-gpt.com` 实际重定向到已在避让清单的 `juma.ai`；300 credits 与全模型含 Claude 的免费证据不改变同产品碰撞判定 |
 | TalkAI | talkai.info | Batch 19 无法实时验证：搜索索引称 Claude 3 Haiku 免费免注册，但全部官方请求被 Cloudflare challenge 挡住，不能完成当前模型与免费权益复核 |
 | AI-Chat.dk | ai-chat.dk | Batch 19 同产品后端碰撞：源码明确 `Powered by Claude & OpenAI · Gratis via Puter` 并调用 `puter.ai.chat`；`puter.com` 已在避让表，不是独立托管平台 |
+| AvalAI | avalai.ir | Batch 20 约束 2/注册可达性失败：Claude Opus 5 + 邮箱 25,000 toman/手机后累计 200,000 toman 真实，但付费仅伊朗银行卡/Shetab（国内封闭支付轨道，非允许的国际标准支付）；完整权益要求伊朗手机号→注册 Hard；另有 Anthropic unsupported-country/转售授权与连续性风险。 |
+| 1xAI | 1xai.ir | Batch 20 约束 2/注册可达性失败：Claude 全线 + 100,000–1,000,000 toman 赠金真实，但充值仅 Zarinpal/伊朗银行卡（国内封闭支付轨道）；需伊朗 national ID + mobile→Hard；Iran 不在 Anthropic supported-country 清单且转售授权不明，存在出口合规、封号与服务中断风险。 |
+| BTL Runtime | rntm.sh | Batch 20 Gate 2/去重失败：quickstart 称 `$5` no-card 且示例 GLM 5.2，但当前 `/offer` 要求 Dodo 绑卡并把 `$5` 限为 DeepSeek-only/7 天；唯一免费 GLM 路由实际依赖已避让 OpenRouter 的 `z-ai/glm-5.2:free`，并非法独立福利。 |
+| LapakVIP Router | router.lapakvip.com | Batch 20 Gate 2 当前失败：存在 signup-bonus 框架但当前页面使用 “bonus disabled (0)” fallback；免费模型只有 ox-alpha/qwen3.8，目标 `lv/claude-*`、`lv/glm-5.2`、`lv/kimi-k3` 均未建立免费路径。 |
+| HackWithClaude | hackwithclaude.com | Batch 20 去重排除：官方 privacy 明示使用 router.lapakvip.com/Anthropic upstream 且共享 `lv/*` IDs，另手工发 BandelAI upstream key；不是独立提供商。 |
+| FableAPI | fableapi.app | Batch 20 命中约束 1 + Gate 2：页面有 `zh-CN` alternate/中文切换，且仅介绍 OmniaKey/Anthropic 付费 top-up，无自身免费 credits。 |
+| TreeRouter API 子域 | api.treerouter.ai | Batch 20 apex 去重 + 约束 1：命中既有 `treerouter.ai`，页面有中文切换并突出中国手机号可注册；内容主要介绍 NVIDIA 免费 GLM 而非独立 TreeRouter 福利。 |
+| PricePerToken | pricepertoken.com | Batch 20 类型失败：价格/资讯目录，不托管模型；关于 Anthropic `$5` 的第三方汇总不能作为官方免费权益。 |
+| Derrick App | derrick-app.com | Batch 20 证据冲突：feature 页称 Ask Claude 可 100 calls/月无卡，机器可读 pricing 却将 AI enrichment/Claude 放在 €9/月 MINI；按不利解释排除。 |
+| MixHub AI | mixhubai.com | Batch 20 命中约束 1：官方 Claude 页面暴露 `hrefLang="zh"` 且显示 WeChat 联系入口。 |
+| PrimeClaws | primeclaws.com | Batch 20 Gate 2 + 约束 1：100 Kimi requests/day 只随付费 hosting plan 提供，且站点有 `/zh-CN` locale。 |
+| Nut Studio | nutstudio.imyfone.com | Batch 20 命中约束 2：官方购买流程列 UnionPay 与 Alipay。 |
+| Murmell | murmell.com | Batch 20 BYOK + 约束 1：要求连接用户已有 agent subscription/API keys，且有 `/zh` locale；最低 $39/月。 |
+| GitLab Duo | gitlab.com | Batch 20 命中约束 4：30 天 Ultimate trial 无卡且 24 credits 可用于 Claude Opus 4.8，但 GitLab 为上市主流 DevOps 平台，不作为发现。 |
+| TokenPortal | tokenportal.id | Batch 20 Gate 2：目录有 GLM-5.2/Kimi K3，但目标模型均需购买；免费 models 为其他开源模型。 |
+| Fikra API | fikraapi.co.ke | Batch 20 Gate 1：300K free tokens 真实，但 registry 仅 Fikra 自研模型，无 Claude/GLM/Kimi。 |
 | Nexotao | nexotao.com | Gate 2 失败：印尼中转（Claude Opus 4.8 + DeepSeek-V4-Pro），但作者原文自认"No free credits. New accounts start at zero"，IDR/QRIS 充值（Rp10,000 起）纯付费制；Claude/GLM/Kimi 目录经模型页核实 |
 | Core42 Compass | core42.ai | Gate 2 失败：阿联酋 G42 旗下，Claude Sonnet 4/4.6、Opus 4.6/4.8 目录真实，但开发者 playground 免费仅限开源模型（Llama-3.3 70B/JAIS30B），无任何免费 Claude 额度 |
 | Yotta Shakti Studio / Shakti Cloud | shakticloud.ai / yotta.com | Gate 1 失败：印度 Hiranandani 集团，₹10,000 免费额度（30 天、企业邮箱+KYC、免卡，CNBC-TV18/ET 报道）属实，但官方文档目录（docs.shaktistudio.ai llms.txt + /ai-endpoint/）仅 NVIDIA NIM 开源模型（Gemma/Qwen/DeepSeek/Llama/Flux/Whisper），无 Claude/GLM/Kimi——LinkedIn 声称的"Kimi-K3/GLM-5.2 token factory"在文档中查无实据 |
@@ -340,3 +366,14 @@ This file tracks all platforms discovered across batches to avoid duplicates.
 - **方法学纠偏**: 支付品牌未公开时只记录“未核实”，不从 Stripe 推断卡品牌；搜索摘要只作线索，硬门槛最终以官方 pricing/docs/live endpoint 为准；任何额度金额、覆盖模型或语言证据冲突都作不利解释。
 - **验证边界**: 本批未创建候选账号，Agentuity 的 $5 到账、过期日和实际 Claude 扣费未做账号级实测；Reddit 抓取仍受 403 限制。所有“无卡/无 KYC”结论仅按公开注册与官方条款采信。
 - **avoid-domains.txt 升级**: 汇总四路新遇到的产品、子域和别名后达到 1541 条唯一域名，无重复、无空行并保持排序；公司登记、新闻、评价和通用搜索来源域名不污染产品避让清单。
+
+## Batch 20 Notes
+
+- **避让基线**: 以 Batch 19 的 1541 个权威产品域名为底，合并 tracker host/apex 后得到 1590 条临时筛选集（SHA-256 `3078d94862a79f2761db8e5c138f5d07357dcbc6a78ace97ca78dc53d5b7a498`）；所有候选先做 apex、子域、品牌改名、上下游与镜像去重。
+- **四路结论**: 新发布、社区 launch、regional、开发工具/crypto 四路均完成；严格复核后 **0 个正式通过、10 个 Provisional、16 个 Excluded**；AvalAI/1xAI 因伊朗国内封闭支付轨道与全球可达性要求转为 Excluded。不因目标数量而降低标准。
+- **最强 public-evidence 候选**: Vaaya（$2 + Claude/GLM/Kimi）、AnyAPI（100K anyTokens/day + GLM/Claude Basic）、ai&（$50 coupon + GLM 5.2）、AvalAI/1xAI（真实注册赠金 + 当前 Claude）。前三者主要缺 merchant checkout allowlist；AvalAI/1xAI 虽过模型与赠金门槛，但 Shetab/Zarinpal 仅服务伊朗银行卡，非允许的国际标准支付轨道，且叠加 unsupported-country/授权/KYC 风险，正式排除。
+- **开发工具候选**: cto.new、Magic Patterns、Simtheory、Everbot 均同时具备免费档/试用与 Claude 目录，但 free-plan exact allowlist、token pool 或 checkout methods 未闭环；统一列 Provisional，不从“Stripe/card”推断没有 UnionPay/Alipay/WeChat Pay。
+- **冲突作不利解释**: BTL Runtime 当前 offer 把 starter credit 限为 DeepSeek-only 且要求 Dodo 绑卡，推翻旧 quickstart 的 no-card `$5`；LapakVIP bonus 当前为 0；Subconscious 的 no-card marketing 与 Clerk `free_trial_requires_payment_method:true` 冲突；Arcee/Zro 优惠均可能已过期或耗尽。
+- **严格避重案例**: `api.treerouter.ai` 命中已避让 apex `treerouter.ai`；HackWithClaude 明示使用 LapakVIP/BandelAI 上游；`pricepertoken.com` 仅为资讯目录；`fableapi.app` 有 zh-CN locale。四者均不得包装成新发现。
+- **验证边界**: 本批未注册账号、未创建 API key、未实际扣赠金调用目标模型，也未进入登录后的 merchant checkout；结论均限于 2026-08-26 可访问的官方公开页面/API/frontend assets。
+- **avoid-domains.txt 升级**: 汇总四路新遇到的产品、子域、运营品牌与上下游别名后达到 1634 条唯一 apex/独立产品域名；剔除价格资讯、新闻和无关公司背景来源，保持小写、排序、无重复、无路径。

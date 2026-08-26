@@ -55,6 +55,8 @@ This file tracks all platforms discovered across batches to avoid duplicates.
 | 15 | LLMGraph | llmgraph.ai | 2026-08-24（边缘：首页明示 Claude Sonnet 4.5 + Claude Haiku 4.5 平台托管，注册送 free model credits 无卡；⚠️ 免费额度金额全站未公示、pricing FAQ 自相矛盾（标题"Do I need a credit card to start? Yes"正文却说 no card required）、无免费档（最低 Hobby $40/月+$5/席）；Katabarwa Labs Inc./特拉华+西雅图/2026 年成立、第三方零评价→中高风险） |
 | 15 | JetBrains AI Free | jetbrains.com | 2026-08-24（边缘：AI Free 档含 limited cloud quota 且 Anthropic 为官方列名 provider、buy 页矩阵有"Claude Agent"行；⚠️ 两处官方页直接矛盾——ai-service-license 称"one-time, non-renewable limited quota"，ai-ides-faq 称"included quota resets every 30 days"；需先持合格 IDE 授权（IntelliJ IDEA CE / PyCharm CE 明确排除）→注册 Hard；另有地区白名单限制；supported-llms 文档 404 无法确认具体 Claude 型号；JetBrains s.r.o./布拉格/2000 年/2000+ 员工→低风险） |
 | 15 | VoltageGPU | voltagegpu.com | 2026-08-24（边缘：api.voltagegpu.com/v1/models 确认 GLM-5.2-TEE $2.3125/$7.3075 与 Kimi-K3-TEE $5.55/$27.75 全部 confidential_compute；⚠️ 无条件免费额度仅覆盖 Qwen3-32B-TEE（3 条匿名+50 条/月），能覆盖 GLM/Kimi 的 $5 额度需推荐码，且官方 /pricing JSON-LD 自认"There's no unconditional free trial"→注册难度 Hard；VOLTAGE EI/SIREN 943 808 824 00016/法国 Solaize/2025 年→中风险） |
+| 18 | GreenPT | greenpt.ai | 2026-08-26（荷兰乌得勒支 GreenPT B.V.，2025 年成立，CEO Robert Keus、CTO Cas Burggraaf，EU 数据中心/100% 可再生能源/AIC4NL 成员；官方"every new account starts with a 14-day free trial, no credit card required"（含 API 语境，见 use-greenpt-in-claude-code 页），API-only 订阅档 Free，docs 订阅页"Every plan includes a 14-day free trial"；⚠️ €5 API credits 仅第三方(felloai)提及未见官方原文、"no card"与注册流"tiny test charge"措辞矛盾→注册 Moderate；托管 glm-5.2 €1.10/€4.40 + kimi-k3 €3.30/€16.50（无 Claude，纯 open-weight）→风险 Low-Medium） |
+| 18 | FastRouter | fastrouter.ai | 2026-08-26（注册即赠"Millions of tokens"免费 credits、官网明示"No credit card required"，Starter"Free forever"档（1 BYOK key/1M 请求每月），$0 模型加价；目录实测含 kimi-k3 + claude-fable-5/opus-5/sonnet-5（GLM 最高 glm-5/5.1 无 5.2）；⚠️ ToS 免费 trial credits 30 天过期、:free 路由需付费余额>$1、ToS 实体"Ai.tech Ltd"注册地未披露、团队印度(Hyderabad)为主→中风险） |
 
 ## Excluded Platforms
 
@@ -162,6 +164,28 @@ This file tracks all platforms discovered across batches to avoid duplicates.
 | CloudFerro / Krutrim / E2E Networks / Float16 / Siam.ai / FPT Cloud / Maritaca / Magalu Cloud | - | Gate 1 未成立：Maritaca 仅自研 Sabiá 系列（R$20 赠金），Krutrim（₹10,000）与 E2E（₹2,000）赠金为 GPU/云额度非目标模型推理，Magalu 无此类模型 API |
 | Simstudio.ai | simstudio.ai | 与已排除 sim.ai 为同一产品，且 TLS 证书错误（no alternative certificate subject name matches） |
 | Helyx AI（重复来源） | helyxai.space | Lane C 亦独立触达并弃用：社区目录自认"the website does not currently publish exact details such as the number of free credits, token limits, daily or monthly usage quotas" |
+| Nexotao | nexotao.com | Gate 2 失败：印尼中转（Claude Opus 4.8 + DeepSeek-V4-Pro），但作者原文自认"No free credits. New accounts start at zero"，IDR/QRIS 充值（Rp10,000 起）纯付费制；Claude/GLM/Kimi 目录经模型页核实 |
+| Core42 Compass | core42.ai | Gate 2 失败：阿联酋 G42 旗下，Claude Sonnet 4/4.6、Opus 4.6/4.8 目录真实，但开发者 playground 免费仅限开源模型（Llama-3.3 70B/JAIS30B），无任何免费 Claude 额度 |
+| Yotta Shakti Studio / Shakti Cloud | shakticloud.ai / yotta.com | Gate 1 失败：印度 Hiranandani 集团，₹10,000 免费额度（30 天、企业邮箱+KYC、免卡，CNBC-TV18/ET 报道）属实，但官方文档目录（docs.shaktistudio.ai llms.txt + /ai-endpoint/）仅 NVIDIA NIM 开源模型（Gemma/Qwen/DeepSeek/Llama/Flux/Whisper），无 Claude/GLM/Kimi——LinkedIn 声称的"Kimi-K3/GLM-5.2 token factory"在文档中查无实据 |
+| Cortecs | cortecs.ai | Gate 2 失败：奥地利维也纳 Cortecs GmbH"Europe's LLM Router"，150+ 模型含 GLM 5.2/Kimi K3/Claude，5% 服务费 EUR 结算，但须绑卡+top-up 预付，无免费档/试用/赠金（pricing + quickstart 核实） |
+| Evroc Think Models | evroc.com | Gate 2 失败：瑞典 Evroc，models.think.evroc.com/v1 托管 zai-org/GLM-5.2 + moonshotai/Kimi-K2.6，纯按量付费；14 天 Roc 试用属另一产品线 |
+| Vivgrid | vivgrid.com | Gate 2+区域失败：运营在新加坡（LinkedIn 总部 One North）但页脚法律实体为美国 Allegro US, LLC（2261 Market Street, San Francisco）；目录含 claude-opus-4-8/5、glm-5.2/5.3、kimi-k3，但 Free 档仅"basic models"（标准限速），Claude Opus 4.8/Fable 5 在 Growth $25/月——免费额度不覆盖目标模型 |
+| JAPAN AI | japan-ai.co.jp | Gate 2+类型失败：日本聊天服务（GPT/Claude/Gemini 切换 + 转售），"無料トライアル お問合せください"（联系销售），Kimi K2 仅 Premium 捆绑，非开发者 API 中转 |
+| ai-gateway.kr | ai-gateway.kr | Gate 2 失败：韩国企业级 AI API 集成管理平台，无免费档/试用/赠金证据 |
+| AIKosh / IndiaAI Compute Portal | aikosh.indiaai.gov.in / compute.indiaai.gov.in | 类型失败：印度政府（MeitY/CDAC Airawat）Jupyter 笔记本平台（免费 CPU + 4h 免费 A100 GPU 档），非 API 中转；338 模型目录中 GLM/Kimi 未确认 |
+| ExcelScale | （马来西亚，域名未核实） | 证据不足：2026-08 上线新闻（taiwannews/sinarharian）仅覆盖，100+ 模型 OpenAI 兼容 API、企业向；无定价/免费试用/注册页面可核 |
+| GoesAI | goesai.com | Gate 2+1 失败：多语言支持页真实，但无免费档措辞、模型目录无法验证 |
+| Xpersona | xpersona.co | Gate 2 失败：前沿模型目录真实（Claude Fable 5/GPT-5.6，"50% cheaper"），但预付 $2 起、$20/月起纯付费 |
+| Umans AI | umans.ai | Gate 2 失败：印度，OpenAI/Anthropic 兼容 API（umans-glm-5.2、umans-kimi-k3），AWS Marketplace 按量付费（1 credit=$1），无免费 credits |
+| HPC-AI | hpc-ai.com | Gate 2 失败：新加坡 Colossal-AI 系 GPU 租赁（B200/H200）+ 充值返点（最高 12%），非目标模型免费档 |
+| Ambient | ambient.xyz | 区域失败：旧金山团队，GLM 5.1/5.2 + Kimi K2.6/K2.7 目录真实但无免费 API 档 |
+| CoralBricks | coralbricks.ai | 区域失败：Redmond WA，创始人 Hitesh Jain，2025-07 成立，非本 lane 目标区域 |
+| Lilac | getlilac.com | 区域失败：Lilac Research Inc.（特拉华/旧金山），Kimi K2.6 + GLM 5.2，美国实体 |
+| Meganova | meganova.ai | 区域失败：旧金山，美国实体 |
+| Daoxe | daoxe.com | 命中约束 1：首页为中文「AI大模型API网关」，中文站点排除 |
+| Moark | moark.com | 命中约束 1：docs 含中文锚文本，疑似中国实体/面向中文市场 |
+| CrofAI | crof.ai | 证据不足：HQ 未披露；韩国 Jeonju 的 Croft AI 为农业 AI 大概率无关 |
+| AIHub Korea | aihub.or.kr | 类型失败：韩国政府数据集平台（aihubshell + API key 仅用于数据下载），无 LLM 模型 API/免费试用 |
 
 ## Batch 2 Notes
 
@@ -233,3 +257,13 @@ This file tracks all platforms discovered across batches to avoid duplicates.
 - **create.xyz → Anything 改名陷阱**: create.xyz 全站已改叫 "Anything" 且 11 处引用 anything.com（黑名单第 113 行），同产品换名重发命中黑名单即弃——验证时必须抓站点品牌自述，不能只看 URL。
 - **monica.im 判定记录**: 免费 40 次/日基础模型含 Claude 4.5 Haiku 为真且托管，但 10M+ 用户（LinkedIn 自述）命中"大众平台不收录"；运营方 Butterfly Effect (HK) 与中国大陆关联、支付页有区域暂停字样，按约束 3/4 双杀。
 - **未能覆盖**: Reddit 全程 403 无法取一手口碑；WeWeb AIGateway providers 在 VitePress SPA 里无法静态抓取（.md 404）；PearAI pricing JS 墙；solo.build DNS 失效（000）无法评估；Browserbase $5 tokens 月重置 vs 一次性未在公开页钉死（官方 blog 提"monthly"额度模式，仍建议开号复核）。
+
+## Batch 18 Notes (Lane C — Regional Platforms)
+
+- **lane 范围与分工**: batch18 四路并行，本 lane C = 区域/非主流平台（拉美、非洲、中东、东南亚、南亚、东欧、日韩台、澳新）。A 路 = 新发布平台；B 路 = 免费档打包 Claude/GLM/Kimi 的开发工具；D 路 = crypto/去中心化推理。
+- **本 lane 判定（与 Batch 15 Lane B 的区域口径一致）**: 目标区域清单虽未列西欧，但沿用了 Batch 15 的"非美非中区域"惯例——GreenPT（荷兰）作为 EU 主权/可持续定位的非主流平台收录并明确标注地域；FastRouter 团队印度 Hyderabad 为主，归入南亚向候选。
+- **GreenPT Gate 2 证据链（本 lane 最有价值的验证）**: 官方 use-greenpt-in-claude-code 页原文"You pay per token through GreenPT API credits, and every new account starts with a 14-day free trial, no credit card required"——把 14 天试用直接放进 API 集成语境的唯一官方句子；docs 订阅页"Every plan includes a 14-day free trial"且 API-only 档标价 Free。⚠️ 三方口径（felloai 评测被 Cloudflare 挡住）称 API-only 新号赠 €5 credits，但 greenpt.com/create-account 的 flight data 只找到"Step 1 · Add credits / No subscription is required for API access"和"You already have €{balance} in credits"占位串，未找到 €5 原文；pricing 页"no credit card required"与注册流"verify your payment details (a tiny test charge)"存在措辞矛盾——按"报告矛盾而非采信有利解读"处理，两处都在报告里如实标注。
+- **FastRouter 判定**: 官网模型页 134 个模型链接实测含 moonshotai/kimi-k3 + anthropic/claude-fable-5|opus-5|sonnet-5（Gate 1 过，靠 Kimi K3/Claude 而非 GLM——GLM 最高仅 z-ai/glm-5、glm-5.1，models.dev 47 模型快照亦无 glm-5.2）；免费证据 = 首页"Get Millions Of Tokens To Start...No credit card required" + Starter Free forever 档 + ToS §1(D)"free Credits in a trial Service automatically expire in 30 days"（ToS 记录 entity = "AI.tech Ltd"，注册地未披露）；:free 路由（10 req/org/日）需正余额 >$1。
+- **区域筛选的硬现实（如实记录）**: 拉美/非洲/中东/东南亚/南亚本地 API 中转在搜索与 models.dev 全库（200 providers）交叉后，能同时过 Claude/GLM/Kimi 门槛 + 免费档门槛的区域实体屈指可数，且大多数已在 avoid-domains.txt 或 prior batches 覆盖（Kenari/Sakura/UserLocal/Magalu/Maritaca/Siam.ai/FPT Cloud/AICredits/OlaKrutrim/E2E/getmerlin/AICompute 等）。本 lane 报告的 22+ 条过滤日志即筛选密度证明；0-2 个达标的薄批次结果与 Batch 19/20/22 先例一致，不做人为填充。
+- **models.dev 全库交叉分析**: 4.3MB/200 providers 解析后，同时含 claude/fable + glm + kimi 键且非黑名单的 provider 约 40 家，其中区域 TLD/实体命中的只有 Kenari（已在黑名单）；greenpt/fastrouter/evroc/cortecs/ambient/coralbricks/lilac/meganova/xpersona/daoxe 等均通过该口径进入本 lane 验证队列。
+- **未能覆盖的方法学限制**: Reddit/HN 全程 403 无一手口碑；felloai.com 与多条 Cloudflare 挑战站无法静态抓取；cortecs.ai、jalapeno-cloud.ai、docs.greenpt.ai 部分子页为 Next.js JS 渲染，靠 flight-data 提取与 web_search 摘要补证；所有"免卡"结论均按官方公示措辞采信，无人真正注册到 dashboard 证实 €5 赠金与 :free 路由阈值。

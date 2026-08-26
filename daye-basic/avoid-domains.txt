@@ -29,11 +29,14 @@ agentsea.com
 agentsky.dev
 agnes-ai.com
 agnost.ai
+ai-gateway.kr
 ai-hermes-agent.com
+ai.cc
 ai.kelly.cloud
 ai.osiris-code.com
 ai4all.nexus
 aiapi-pro.com
+aiapi.world
 aiapiflow.com
 aiberm.com
 aicamp.so
@@ -48,12 +51,15 @@ aidevhub.io
 aifreeforever.com
 aigateway.sh
 aigentools.io
+aihub.or.kr
 aihubmix.com
 aikeedo.com
+aikosh.indiaai.gov.in
 ailucius.com
 aimarcusimage.eu
 aimlapi.com
 ainisa.com
+aionlabs.ai
 aipower.me
 aiprimetech.io
 aiproducthub.cn
@@ -66,6 +72,7 @@ aisbf.cloud
 aisearch.vip
 aishop24h.com
 aitoaihub.com
+aiwave.live
 aiwith.chat
 akarouter.dev
 akashml.com
@@ -73,6 +80,7 @@ aki.io
 allaiask.com
 allganize.ai
 alterhq.com
+ambient.xyz
 amii.ca
 ampcode.com
 amy.vc
@@ -189,6 +197,7 @@ buildy.so
 bupkis.app
 buyllm.live
 byephone.io
+bytecatcode.org
 bytez.com
 cabina.ai
 callio.ai
@@ -200,6 +209,7 @@ careti.ai
 cassidyai.com
 catchupinbox.com
 ccode.dev
+cctq.ai
 celeron.solutions
 cellcog.ai
 centia.io
@@ -229,6 +239,11 @@ chatx.ai
 chatzima.com
 cheapcredits.ai
 cheaprouter.club
+chianapi.com
+chinaapi-ru.com
+chinaapi.ai
+chinaiapi.com
+chinamodelapi.com
 chorus.com
 chorusai.net
 chutes.ai
@@ -276,6 +291,7 @@ cogenai.kalavai.net
 cometapi.com
 commandcode.ai
 completions.me
+compute.indiaai.gov.in
 computer-agents.com
 concentrate.ai
 conclaveai.dev
@@ -286,8 +302,11 @@ contextch.at
 continue.dev
 conversiontools.io
 convex.dev
+coralbricks.ai
 corcel.io
 core.today
+core42.ai
+cortecs.ai
 cosmicjs.com
 costbench.com
 costlyinfra.com
@@ -300,6 +319,7 @@ create.xyz
 createvision.ai
 creatorbid.ai
 crewai.com
+crof.ai
 crowdai.io
 crushon.ai
 crusoe.ai
@@ -311,6 +331,7 @@ cursor.com
 cyqle.in
 dahl.global
 danubeai.com
+daoxe.com
 databricks.com
 databutton.com
 datastudios.org
@@ -377,6 +398,7 @@ eurouter.ai
 eve.new
 everfree.vercel.app
 evolink.ai
+evroc.com
 execlave.com
 expectedparrot.com
 ez-pilot.com
@@ -390,6 +412,7 @@ fablepool.com
 faceb.ai
 factory.ai
 fastgptplus.com
+fastrouter.ai
 fdq.ai
 featherless.ai
 felloai.com
@@ -452,6 +475,7 @@ getclaudeapi.com
 getcontextos.com
 getcoyote.app
 getfluxyai.com
+getlilac.com
 getmerlin.in
 getmunin.com
 getsotto.ai
@@ -476,9 +500,11 @@ glm5.app
 glm5.one
 glm52.net
 glm52.site
+glm5api.com
 gmicloud.ai
 goask.chat
 gochu.app
+goesai.com
 gonkarouter.io
 gotoken.ai
 gotrygpt.com
@@ -487,6 +513,8 @@ gpuapis.com
 granola.ai
 graphine.ai
 graphite.com
+greenpt.ai
+greenpt.com
 greptile.com
 groq.com
 gumloop.com
@@ -510,6 +538,7 @@ hontoni.vn
 hoplite.sh
 hopx.ai
 hostyourai.com
+hpc-ai.com
 hq.zone
 huggingface.co
 huggingface.co/chat
@@ -557,6 +586,7 @@ iteri.ai
 iweaver.ai
 izipay.me
 jackthebutler.com
+japan-ai.co.jp
 jenova.ai
 jetbrains.com
 jetpack.com
@@ -570,6 +600,7 @@ k3kimi.com
 kabitapp.com
 kadegate.com
 kapa.ai
+kapibala.asia
 karesupport.tech
 kastra.ai
 kelet.ai
@@ -579,6 +610,8 @@ kezmos.com
 kie.ai
 kilo.ai
 kilocode.app
+kimi-k2.org
+kimik2ai.com
 kimik3.net
 kimrel.com
 kiro.dev
@@ -668,11 +701,13 @@ mastra.ai
 matterai.dev
 maxai.me
 medows.ai
+meganova.ai
 meingpt.com
 merge.dev
 merlio.app
 mewtrucard.com
 microquery.ai
+micuapi.ai
 midrelay.com
 minddraft.ai
 mindstudio.ai
@@ -688,14 +723,17 @@ mkrrm.com
 ml.ink
 mnapi.com
 mnemosphere.ai
+moark.com
 modal.com
 modelhub-api.com
+modeloc.com
 modelplane.dev
 modelslab.com
 moltis.org
 monica.im
 monogram.ai
 moped.base44.app
+morphllm.com
 moxt.ai
 multi-ai.chat
 multillm.pro
@@ -730,6 +768,7 @@ nevel.ai
 nexchat.akashdev.me
 nexgate.app
 nexos.ai
+nexotao.com
 nexus-gateway.org
 nexusify.co
 ngrok.com
@@ -766,6 +805,7 @@ okara.ai
 olakrutrim.com
 ollama.com
 omnesuite.com
+omniakey.com
 omnigpt.co
 omniroute.online
 omnirouter.ai
@@ -818,6 +858,7 @@ ovhcloud.com
 ovth.dev
 oxlo.ai
 p0.systems
+packyapi.com
 pacmanai.com
 pagetochat.com
 palix.ai
@@ -957,6 +998,7 @@ selbstbild.eu
 sentx.ai
 senvia.dev
 septorlabs.com
+shakticloud.ai
 shipclaw.org
 shortapi.ai
 shortwave.com
@@ -999,6 +1041,7 @@ spellabee.com
 spheron.network
 sphinx.ai
 srijonx.com
+sssaicode.com
 stackai.com
 stacker.ai
 stardreamgames.com
@@ -1068,6 +1111,8 @@ tkcoreai.com
 toapis.com
 todofor.ai
 together.ai
+tokeness.ai
+tokeness.io
 tokenfactory.nebius.com
 tokenharbor.ai
 tokenlayer.net
@@ -1096,6 +1141,7 @@ typebot.io
 typingmind.com
 uai.sh
 ubik.studio
+umans.ai
 unbottled.ai
 uniclaw.ai
 unideck.ai
@@ -1104,6 +1150,7 @@ unify.ai
 unimodel.ai
 unitool.ai
 unlimited-claude.com
+unlimited.surf
 unlimitedclaude.com
 unorouter.com
 uomi.ai
@@ -1143,6 +1190,7 @@ vireana.com
 virouter.com
 visionstory.ai
 vita-ai.net
+vivgrid.com
 voiceflow.com
 voidai.app
 voker.ai
@@ -1152,6 +1200,7 @@ vonwerk.com
 vr.dev
 vtchat.io.vn
 vynix.app
+wanapis.com
 wandb.ai
 wanderwhim.com
 warp.dev
@@ -1173,6 +1222,7 @@ worldclaw.ai
 writingmate.ai
 x5lab.dev
 xinoapi.com
+xpersona.co
 xtokenchecker.com
 xyris.site
 xytext.com
@@ -1181,6 +1231,7 @@ yansu.app
 yathaai.com
 yepapi.com
 yolo-auto.com
+yotta.com
 yupp.ai
 z.ai
 zambo.dev
@@ -1198,5 +1249,6 @@ zetadeck.com
 zite.com
 zropi.com
 zukijourney.com
+zuplo.com
 zyloo.io
 zynixai.app

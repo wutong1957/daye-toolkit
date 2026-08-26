@@ -90,6 +90,8 @@ This file tracks all platforms discovered across batches to avoid duplicates.
 | 22 | Wysor | wysor.io | 2026-08-26 | 永久 Free 提供 5 个 AI models、无卡；总目录列 Claude Opus 5/Sonnet 5/Haiku 4.5、GLM-5.2、Kimi K3。Wysor IT Solutions UG/德国/具名董事，但 Free 的具体 5 模型、消息/额度限制与 Stripe merchant allowlist 均未公开；独立评价极少。 |
 | 22 | Agentman Agent Builder | agentman.ai | 2026-08-26 | Free 每月 200 agent credits、3 agents、无卡，并明确运行 OpenAI/Anthropic/Google 托管模型；但页面未明确写 Claude、未公开 Anthropic selector/model ID，也未证明免费任务一定路由到目标模型。Chain of Agents, Inc. DBA Agentman/美国、具名团队；支付处理商与 merchant allowlist 均未披露。 |
 | 22 | HolaGPT | holagpt.com / holagpt.ai | 2026-08-26 | 当前 SEO/营销 copy 提到 Claude Sonnet 4.6；未登录页实测提示“已用完 3 条免费消息”，注册提示称可解锁不限消息，但两条免费路径都未链接可选 Claude。当前 live subscription UI 主推 7 天 Stripe 验卡 trial，bundle 内仍混有旧 30 天促销字符串。HOLAGPT LLC 法律页保留 jurisdiction/address/email 占位符，实体未验证、merchant allowlist 不明，是最弱且风险最高的 Provisional。 |
+| 23 | Agentplace | agentplace.io | 2026-08-26 | 永久 Free、无卡；首页称 2,000 AI credits，比较页称 1,000 agent calls/月并含 built-in Anthropic（Claude Sonnet/Opus），BYOK 可选；模板明确用 Claude Sonnet 4.5。Agentplace, Inc./Delaware，创始人 Uladzislau Yanchanka，未确认融资。Free 精确 Claude allowlist/额度口径与 merchant checkout allowlist 未公开。 |
+| 23 | BluesMinds | bluesminds.com | 2026-08-26 | Free `$0 forever`，注册 500 pi credits、永不过期、可 test any model、无卡；live pricing 的 default group 列 `moonshotai/kimi-k3`、`glm-5.3`、`glm-5.2`。仅 GitHub OAuth，无电话/KYC。未公布最小请求实际扣多少 pi credits、卡/crypto merchant allowlist，且无法律实体/团队/融资，India RDAP 与 phishing/低信任警告使风险 High。 |
 
 ## Excluded Platforms
 
@@ -271,6 +273,24 @@ This file tracks all platforms discovered across batches to avoid duplicates.
 | GetModel | getmodel.ai | Batch 22 Gate 2 失败：Kimi K3 为按 token 付费，官方说明 Moonshot 新用户 ¥15 试用 credit 当前不能用于 K3。 |
 | DDS Hub | ddshub.cc | Batch 22 Gate 2 + 约束 1/2：首页就是中文“呆呆兽中转站”，API 使用前需 top-up；官方明确支持 Alipay/WeChat Pay，所谓 free registration/API key 不含可调用 Claude 的免费余额。 |
 | OneFreeAPI | onefreeapi.cloud | Batch 22 命中约束 2：100K signup tokens 与 Kimi K3/OpenAI-compatible 路径有宣传，但官方支持 WeChat Pay 和 Alipay；apex 已在避让清单。 |
+| ArcaneAPI | arcaneapi.com | Batch 23 当前可用性/Gate 2 失败：营销页宣称 `$10`、无卡、all models 并展示 `claude-sonnet-4-6`，但官方文档指定的 `api.arcaneapi.com` 当前 DNS NXDOMAIN，无法建立“当前可调用”的模型服务与免费权益；营销站自报 operational 不能替代真实 API endpoint。 |
+| Tobira.ai | tobira.ai | Batch 23 类型/Gate 2 失败：beta 当前免费、每 agent 约 1,000 conversations/月且最多 3 agents，内部 pipeline 使用 Claude Haiku 4.5/Sonnet 4.5；但 Claude 仅用于平台内部匹配/评分，无用户 model selector、API entitlement 或可支配 Claude credits。 |
+| ProjectCOZY | projectcozy.me / cozyapi.com | Batch 23 Gate 2 当前失败：Free `$0`/20 prompts/1 天/no card 仅限 trial models；live `/api/proxy/models` 明示 `kimi-k3`、Claude 5 Sonnet/Opus、GLM-5.2/5.1 全部 `trialEligible:false`，仅将于 2026-08-31 sunset 的 Kimi K2.5 为 true。 |
+| RouterPlex | routerplex.com | Batch 23 Gate 2 失败：官方 billing 明确 no universal signup credit；生产使用最少 card top-up `$5`，USDT 最低约 `$12`。固定 live test 响应不是可支配模型推理权益。 |
+| inference.sh | inference.sh | Batch 23 Gate 2 失败：Starter `$0/月` 明确为 `$0 credits/month`；免费只是账户/限速/存储框架，模型运行按次付费。 |
+| ModelGates | modelgates.com / modelgates.ai | Batch 23 Gate 2 未闭环：Free 宣传每月 100 requests 但仅 select models，未证明覆盖 Claude/GLM/Kimi；all-model PAYG 需最低 `$5` top-up。 |
+| RouterBase | routerbase.com | Batch 23 Gate 2 失败：Free tier 仅代表接入和 60 RPM，模型仍按上游 token 价 + platform fee 计费，未提供免费模型余额。 |
+| Tracer Echo | tracerml.ai | Batch 23 Gate 1/2 失败：只暴露聚合模型 `echo`，不能选择/保证 Claude、GLM 或 Kimi；当前价格约 `$10/$50` 每 1M tokens，非免费。 |
+| Standard Compute | standardcompute.com / stdcmpt.com | Batch 23 Gate 1 未闭环：无卡 free usage/trial 有宣传，但 API 只能指定聚合路由模型 `standardcompute`，底层目标模型不可精确选择或保证，固定免费金额也未公开。 |
+| Make | make.com | Batch 23 主流排除：Free 1,000 credits/月确能在 Simple Text Prompt 无 Anthropic key 使用 Claude Haiku 4.5，但 Make 已有 400,000+ organizations/数百万用户并由 Celonis 持有，属于主流平台。 |
+| AdaL Agent | adalagent.ai | Batch 23 严格去重：7 天无卡 Pro trial 可选 Claude Sonnet 4.6/5，但运营方为 SylphAI, Inc.，既有 `sylph.ai` 已在避让集，不算独立新平台。 |
+| GoSearch | gosearch.ai | Batch 23 Gate 2 失败：Free `$0`/无卡只含 1 个 standard model `GPT-4.1`；Claude/Gemini/model switching 属 Pro advanced models。 |
+| clawd.run | clawd.run | Batch 23 当前 Gate 2 未闭环：索引仍显示 7 天/1,000 credits trial，但 live pricing 仅 Hermes `$29`、OpenClaw `$29`、Both `$49`；当前 Claude 路径为 BYOK 或付费 platform key，旧 trial 不采信。 |
+| Browser Use | browser-use.com | Batch 23 Gate 2 失败：Free 每月 10 agent tasks，但托管默认为 GPT-5.6 Luna；Claude Opus 5 在按 token 付费目录，未证明免费 tasks 覆盖 Claude。 |
+| Kortix / Suna | kortix.com / suna.so | Batch 23 Gate 2 失败：Free 每月 200 credits 明确用于 sandbox compute；premium model 需 BYOK，managed models 在付费/pooled-credit 路径。 |
+| PrivateMind | privatemind.ai / options-it.com | Batch 23 Gate 2 失败：Kimi K3 仅对 Options Technology 的 existing customers “no additional cost”，实质捆绑已有付费客户关系，不是新用户零成本权益。 |
+| Inworld Router | inworld.ai | Batch 23 Gate 2 失败：Claude/其他 routed models 按 provider listed rates + credit purchase fee 计费；Free On-Demand 未承诺独立 Router/Claude 免费 token balance。 |
+| Sakana Fugu free promo | sakana.ai | Batch 23 Gate 2 当前失败：临时免费活动已于 2026-07-11 结束，当前无可达的目标模型免费权益。 |
 | HPC-AI | hpc-ai.com | Gate 2 失败：新加坡 Colossal-AI 系 GPU 租赁（B200/H200）+ 充值返点（最高 12%），非目标模型免费档 |
 | Ambient | ambient.xyz | 区域失败：旧金山团队，GLM 5.1/5.2 + Kimi K2.6/K2.7 目录真实但无免费 API 档 |
 | CoralBricks | coralbricks.ai | 区域失败：Redmond WA，创始人 Hitesh Jain，2025-07 成立，非本 lane 目标区域 |
@@ -440,3 +460,14 @@ This file tracks all platforms discovered across batches to avoid duplicates.
 - **中文与支付硬排除**: Haimaker、Happycapy、AgentX、APITO、API Pick、Snowflake 均有官方中文本地化；APITO/OneFreeAPI/DDS Hub 另有 WeChat 或 Alipay 路径。处理商支持能力不等于 merchant 启用方式，但平台直接公布的方法按硬门槛处理。
 - **验证边界**: 本批未创建账号、未生成 API key、未实际扣 credits 调用目标模型、未进入登录后的 merchant checkout，也未提交 KYC/公司资料。结论限于 2026-08-26 的官方页面、live APIs、frontend assets 与公开公司资料。
 - **avoid-domains.txt 升级**: 新增 28 个 tracker 裁决所涉 apex/别名，以及 39 个已筛选但在模型/免费权益初筛即失败的产品域名，共 67 个 encountered/screened product apex，达到 **1716** 条；Cosmos、HolaGPT、Cosine、Webcrumbs 与 BlazeSQL 等同产品别名只用于后续 brand/operator 避让，不计作独立候选。清单继续保持小写、排序、唯一、无路径、无 parent/child collisions；目录、新闻、评论及身份不清的 `qorabbit.ai` 不进入权威表。
+
+## Batch 23 Notes
+
+- **避让基线**: 从 Batch 22 的 1716 个权威 product/operator apex 出发，合并 tracker host/alias 得到 1774 条临时筛选集（SHA-256 `3fd082defd991689357a13d8707a4ba5dda5de82e61aedbb2e97be7d00cf7cfd`）；搜索前执行 apex、品牌、运营方、重命名、部署别名与上下游去重。
+- **本批结论**: new-launch、registry、regional、SaaS 四路搜索并由主代理补齐 registry lane；严格结果为 **0 个正式通过、2 个 Provisional、18 个新增 Excluded 平台记录**。仅保留 Agentplace 与 BluesMinds；ArcaneAPI 因核心 API DNS 失效，不能建立当前可调用服务，正式排除。
+- **ArcaneAPI 可用性矛盾**: marketing/pricing/docs 同时承诺 `$10`、no-card、all models 与 `claude-sonnet-4-6`，但文档指定的 `api.arcaneapi.com` 当前无 A/AAAA/CNAME，Cloudflare/Google DNS 均返回 NXDOMAIN；营销站 status 仍写 operational，不能替代真实 API endpoint。故按当前不可调用正式排除，待 DNS 与 live endpoint 恢复再重审。
+- **Agentplace / BluesMinds**: Agentplace 的 built-in Anthropic 与永久 Free 同页成立，但 2,000 credits 与 1,000 calls/月口径冲突，Free 精确 Claude allowlist 不明；BluesMinds live default group 确认 Kimi K3/GLM-5.3/5.2，500 pi credits 可 test any model，但未给可证明一次最小 target request 足够的 credits conversion，运营主体和安全口碑也很弱。
+- **Edge 候选不收录**: Tobira 的免费 beta 内部使用 Claude 4.5，但用户无法选模型或获得可支配推理 entitlement，因此从 Edge Provisional 降为类型/Gate 2 排除；ProjectCOZY live allowlist 则直接证明当前 Claude/GLM/Kimi 均不在 trial。
+- **主流/去重/付费门槛**: Make 技术上满足 no-key Free Claude Haiku 4.5，但因规模与 Celonis 归属按主流排除；AdaL 命中 SylphAI 运营方去重；RouterPlex/inference.sh/RouterBase/Inworld 均是免费接入而非免费目标推理；过期 Sakana 活动不采信。
+- **验证边界**: 本批未创建账号、未生成 API key、未扣 credits 调用目标模型、未进入登录后的 merchant checkout，也未提交 KYC。支付处理商能力、前端模板方法字符串和匿名搜索摘要均不视为 merchant 实际启用方式证据。
+- **avoid-domains.txt 升级**: 新增本批 37 个已核验产品/运营方/品牌别名 apex，达到 **1753** 条；ProjectCOZY/cozyapi、ModelGates 双 apex、Standard Compute/stdcmpt、Kortix/Suna 与 PrivateMind/Options 等只用于后续严格避让，不重复计作独立候选。继续保持小写、排序、唯一、无路径、无 parent/child collisions。

@@ -13,6 +13,7 @@ abliteration.ai
 academiccloud.de
 acris.ai
 activepieces.com
+adalagent.ai
 adapt.com
 adcasa.io
 adference.xyz
@@ -43,6 +44,8 @@ agentpay.solutions
 agentpay.tools
 agentpay.xyz
 agentpayment.network
+agentplace.io
+agentplace.sh
 agentrouter.org
 agentsea.com
 agentsky.dev
@@ -70,6 +73,7 @@ aiapi.world
 aiapiflow.com
 aiberm.com
 aicamp.so
+aicenter.co.il
 aichatconsole.com
 aichatru.com
 aichatru.ru
@@ -167,6 +171,7 @@ appcosmosai.com
 applaunchflow.com
 appsec.fi
 aprilseries.lat
+arcaneapi.com
 arcee-ai-2025.webflow.io
 arcee.ai
 archtools.dev
@@ -242,6 +247,7 @@ blockrun.ai
 blockrun.com
 blocks.diy
 blogmaker.app
+bluesminds.com
 bluhe.ai
 bolt.new
 bortagent.xyz
@@ -256,6 +262,7 @@ bravo.ai
 breezeclaw.com
 brianni.co
 briefer.cloud
+browser-use.com
 browserbase.com
 browserforge.ai
 bubble.io
@@ -345,6 +352,7 @@ claudestore.store
 claudexia.tech
 claudioai.dev
 clawapi.org
+clawd.run
 clawdy.app
 clawhive.io
 clawpool.ai
@@ -431,6 +439,7 @@ cosmicjs.com
 costbench.com
 costlyinfra.com
 coworker.ai
+cozyapi.com
 crawlchat.app
 crazyrouter.com
 creao.ai
@@ -442,6 +451,7 @@ crisp.chat
 crof.ai
 crossmodel.ai
 crowdai.io
+crun.ai
 crushon.ai
 crusoe.ai
 crusoecloud.com
@@ -502,6 +512,7 @@ dinobase.ai
 directus.io
 display.dev
 distil.net
+dmxapi.com
 docsbot.ai
 docsie.io
 docugenie.ai
@@ -642,6 +653,7 @@ gaianet.ai
 galadriel.ai
 galaxy.ai
 galaxyapi.dev
+gambot.co.il
 gammainfra.com
 gap.ai
 gate.ai
@@ -649,6 +661,7 @@ gaterouter.ai
 gatewai.studio
 gcore.com
 geeky.tools
+gelt.dev
 generous.chat
 genlabs.dev
 gensee.ai
@@ -701,6 +714,7 @@ goesai.com
 goldbean.ai
 gonka.ai
 gonkarouter.io
+gosearch.ai
 gotoken.ai
 gotoki.ai
 gotrygpt.com
@@ -772,6 +786,7 @@ incredible.one
 infer0.com
 inferall.ai
 inference.net
+inference.sh
 inferencehub.tech
 infini.chat
 infomaniak.com
@@ -785,6 +800,7 @@ intercom.com
 interfaze.ai
 interviews.chat
 intunedhq.com
+inworld.ai
 io.net
 ionos.com
 ionrouter.io
@@ -857,6 +873,7 @@ kodezi.com
 kodu.ai
 kombai.com
 korbit.ai
+kortix.com
 korvo.xyz
 krain.ai
 krater.ai
@@ -947,9 +964,11 @@ magicpattern.design
 magicpatterns.com
 magicpatterns.mintlify.app
 magicpatterns.mintlify.dev
+make.com
 makora.com
 manufact.com
 mapleflow.io
+maqdi.com
 marblism.com
 maritaca.ai
 marketplace.neurometric.ai
@@ -1005,6 +1024,8 @@ moark.com
 mocha.ai
 moclaw.ai
 modal.com
+modelgates.ai
+modelgates.com
 modelhub-api.com
 modelishub.com
 modeloc.com
@@ -1035,6 +1056,7 @@ mybodytype.net
 myninja.ai
 myzylo.app
 n8n.io
+nabrah.ai
 naga.ac
 nailgenie.org
 nango.dev
@@ -1158,6 +1180,7 @@ opentoke.com
 opera.com
 operaneon.com
 opper.ai
+options-it.com
 opub.dev
 opus.abhibots.com
 opus4-6.online
@@ -1239,8 +1262,11 @@ poyo.ai
 praka.ai
 primeclaws.ai
 primeclaws.com
+privatemind.ai
 prizmi.ai
 prizmkey.com
+profitbyte.se
+projectcozy.me
 projecthq.pro
 promptai.credit
 promptcowboy.ai
@@ -1311,11 +1337,13 @@ resayil.io
 resetdata.com.au
 respcode.com
 respell.ai
+respond.co.il
 retune.so
 reverie.ai
 reverie.app
 reverie.chat
 reverie.im
+revidapi.com
 rewind.ai
 riftai.su
 rigorcloud.com
@@ -1332,8 +1360,10 @@ rork.com
 routeall.ai
 router.com
 router.one
+routerbase.com
 routerfuel.com
 routerlab.ch
+routerplex.com
 routesme.online
 routing.run
 routing24.com
@@ -1354,6 +1384,7 @@ sabzy.in
 saharaai.com
 sailresearch.com
 sairc.vercel.app
+sakana.ai
 sakura.ad.jp
 salad.com
 sambanova.ai
@@ -1434,9 +1465,11 @@ stack-ai.com
 stackai.com
 stacker.ai
 stackone.com
+standardcompute.com
 stardreamgames.com
 stargptapp.com
 startuphub.ai
+stdcmpt.com
 steadra.dev
 sterlingcoworker.com
 stonefold.ai
@@ -1448,6 +1481,7 @@ subconscious.dev
 subconscious.mintlify.app
 subframe.com
 submodel.ai
+suna.so
 sup.ai
 supa.works
 supademo.com
@@ -1520,6 +1554,7 @@ tines.com
 tinfoil.sh
 tkcoreai.com
 toapis.com
+tobira.ai
 toddle.dev
 todofor.ai
 together.ai
@@ -1544,6 +1579,8 @@ tooljet.ai
 tooljet.com
 torrix.ai
 totalum.app
+touchy.ai
+tracerml.ai
 transcribr.io
 transept.ai
 treerouter.ai

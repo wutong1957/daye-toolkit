@@ -53,6 +53,7 @@ aigateway.sh
 aigentools.io
 aihub.or.kr
 aihubmix.com
+aiim.broke2builtai.com
 aikeedo.com
 aikosh.indiaai.gov.in
 ailucius.com
@@ -111,6 +112,7 @@ api.xyris.site
 apiarc.ai
 apibox.cc
 apidog.com
+apihub.io
 apimatic.io
 apipod.ai
 apisrouter.com
@@ -132,6 +134,7 @@ argy.cloud
 ark-labs.com
 asicloud.cudos.org
 askai.free
+askclaude.shop
 askcodi.com
 askcouncil.app
 askimo.ai
@@ -141,6 +144,7 @@ asterode.ai
 atlara.ai
 atlascloud.ai
 atoms.dev
+atxp.ai
 atxp.chat
 augmentcode.com
 aura.ai
@@ -155,6 +159,7 @@ azure.microsoft.com
 b.ai
 backplain.com
 baduz.com
+bankr.bot
 base44.com
 baseapi.dev
 baseten.co
@@ -179,6 +184,7 @@ blocks.diy
 blogmaker.app
 bluhe.ai
 bolt.new
+bortagent.xyz
 botpress.com
 botthebuilder.net
 boundlessapi.com
@@ -238,6 +244,7 @@ chattier.dev
 chatx.ai
 chatzima.com
 cheapcredits.ai
+cheapestinference.com
 cheaprouter.club
 chianapi.com
 chinaapi-ru.com
@@ -257,12 +264,14 @@ claudefabel.com
 claudemaxhub.com
 claudeopus.app
 claudestore.store
+claudexia.tech
 clawapi.org
 clawdy.app
 clawhive.io
 clawpool.ai
 clawtank.dev
 clawup.org
+clawy.uk
 clevercreator.ai
 clipia.ai
 clodhost.com
@@ -587,6 +596,7 @@ iweaver.ai
 izipay.me
 jackthebutler.com
 japan-ai.co.jp
+jarvisclaw.ai
 jenova.ai
 jetbrains.com
 jetpack.com
@@ -813,6 +823,7 @@ omnitensor.io
 omny.chat
 ona.com
 oneaichat.app
+onecompute.xyz
 onefreeapi.cloud
 onehop.ai
 oneinfer.ai
@@ -850,6 +861,7 @@ orchastra.org
 orchis.app
 orkestralai.com
 orq.ai
+os.virtuals.io
 osiris-code.com
 oss.chat
 overchat.ai
@@ -983,6 +995,7 @@ runware.ai
 rustman.org
 saastweaks.com
 sabzy.in
+saharaai.com
 sailresearch.com
 sairc.vercel.app
 sakura.ad.jp
@@ -1057,6 +1070,7 @@ sup.ai
 supa.works
 supergo.ai
 suprmind.ai
+surplusintelligence.ai
 swanchain.io
 sweep.dev
 sweepvalet.com
@@ -1165,6 +1179,8 @@ uvc.lol
 v0.dev
 valorgpt.com
 valueapi.ai
+valyu.ai
+valyu.network
 vany.ai
 vapi.ai
 vectly.ai
@@ -1188,6 +1204,7 @@ viralcanvas.ai
 viralcanvasai.vercel.app
 vireana.com
 virouter.com
+virtuals.io
 visionstory.ai
 vita-ai.net
 vivgrid.com
@@ -1220,6 +1237,7 @@ wordware.ai
 workik.com
 worldclaw.ai
 writingmate.ai
+x402engine.app
 x5lab.dev
 xinoapi.com
 xpersona.co
@@ -1242,6 +1260,7 @@ zencoder.ai
 zenmux.ai
 zenning.ai
 zerker.ai
+zero.xyz
 zerocoder.com
 zeroregai.com
 zerotwo.ai
@@ -1249,6 +1268,7 @@ zetadeck.com
 zite.com
 zropi.com
 zukijourney.com
+zuluworksai.com
 zuplo.com
 zyloo.io
 zynixai.app

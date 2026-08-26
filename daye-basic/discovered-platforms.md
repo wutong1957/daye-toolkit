@@ -231,6 +231,12 @@ This file tracks all platforms discovered across batches to avoid duplicates.
 | 18 | Browserbase | browserbase.com | 2026-08-26（Free 计划 $0/月 含 $5 model tokens，Model Gateway 托管 Anthropic（anthropic/claude-sonnet-4-6 等，单 key 一账单、市场价零加价），无卡；⚠️ $5 是月重置还是一次性未官方明示；Browserbase Inc./旧金山/$67.5M（KP/CRV/Notable）→低风险） |
 | 18 | Letta | letta.com | 2026-08-26（EDGE：Free 档 3 stateful agents + 有限 Letta Auto 托管配额，Auto 前端路由含 Claude 家族；⚠️ 免费池具体模型未官方点名，定价页强调免费路径主要靠 BYOK（ChatGPT/Codex/Kimi/zAI 编码计划）；Letta Inc./UC Berkeley MemGPT 孵化/$10M seed Felicis→中风险） |
 | 18 | TalkBerry | talkberry.ai | 2026-08-26（EDGE：AI 语言学习应用（浏览器+移动端），主页列 Claude Sonnet 4 托管模型，7 天全功能免费试用无卡；⚠️ 消费向产品、仅试用非永久免费、运营实体不透明（tenereteam）→中高风险） |
+| 18 | Virtuals EconomyOS | os.virtuals.io | 2026-08-26（live compute.virtuals.io/v1/models 64 模型含 Claude Opus 5/Fable 5/Opus 4.8、GLM-5.3/5.2、Kimi K3；免费周度 builder credits $200–$2,000（按 GitHub 仓库星级分 4 档），GitHub OAuth 自动或手动审批，无卡/KYC；Virtuals Pte. Ltd./新加坡/2021 年 PathDAO 转型/$16M seed→低风险，但需合格公共 repo 的注册门槛为 Moderate-Hard） |
+| 18 | Claudexia | claudexia.tech | 2026-08-26（EDGE：托管 Claude Opus 4.8/Sonnet 4.6/Haiku 4.5 proxy-to-Anthropic；$1 免费余额（加入 Telegram 即到账），Email/Telegram 秒注册、无 KYC；⚠️ 仅 $1→小额度、运营方匿名、CIS/俄罗斯市场定位伴制裁风险、YooKassa/CryptoCloud 支付→中高风险） |
+| 18 | Clawy AI Gateway | clawy.uk | 2026-08-26（EDGE：keyless 开放 API，hosted anthropic/claude-opus-4-8；前 5 次付费层级调用/免费/IP，x402 v2 + USDC(Base/Solana)，永久免费 crypto 信号端点为评价钩；⚠️ 匿名单运营者、无法律实体、gateway 为业余规模、.uk 父站含 zh alternate→高风险） |
+| 18 | AIWave | aiwave.live | 2026-08-26（EDGE：GLM-5/5.1/4-Flash + Kimi K2 开放，FAQ 称\"register with email, get $0.20 starter credit\"，但 changelog 横幅称 $1、Reddit/PH 宣传称 $5，口径三矛盾；域名 2026-06-07 注册、运营方匿名（ToS 仅名\"Waffo Pancake\"、HK 法）、PSP 未实名→中高风险） |
+| 18 | ChinaAPI | chinaapi.ai | 2026-08-26（GLM-5.2/5.1 + Kimi k2.7/k2.6；首页\"$2 API credit\"，ToS 承认新号 promotional trial Credits，guides 又称 $1；兑换码制（Email/Telegram/WhatsApp）；ApexNodes (Hong Kong) Limited 可查→中风险；⚠️ mirrors: chinaiapi.com/chinaapi-ru.com/chianapi.com） |
+| 18 | ChinaModelAPI | chinamodelapi.com | 2026-08-26（EDGE：GLM-5.3（2026-08-14 发布）+ Kimi K3；waitlist 推行\"free trial tokens\"非自助即领，one-off $9.9/$999 充值匹配赠金；域名 2026-05-06，USDT/USD1 仅限、自陈无智谱关联；匿名运营、无法律实体→高风险） |
 | Anything / create.xyz | create.xyz | 命中黑名单别名：产品已改名 "Anything"，站点内 11 处引用 anything.com（黑名单第 113 行已有），同产品换名排除；Free 计划 3,000 credits 属实但按约束直接弃 |
 | Tempo | tempo.new | Gate 2 失败（免费额度不覆盖目标模型）：Free 档 30 prompts/月（限 5/日），docs 明示免费默认模型为 GPT-5.4-mini，Claude/Codex 需付费计划或 BYOK key |
 | Mastra | mastra.ai | Gate 2 失败（非平台托管）：Starter Free 仅 observability 事件/CPU 时长，模型全 BYOK |
@@ -292,5 +298,24 @@ This file tracks all platforms discovered across batches to avoid duplicates.
 - **验证强度说明（如实记录）**: 三家均未执行真实注册——"无卡"/"免费额度"均为官方公示措辞采信；待账号复核项：AIWave 实际发放金额（$0.20 vs $1 vs $5）、ChinaAPI $2 credit 是否可真花在 GLM/Kimi 上（redemption-code 兑付流程）、ChinaModelAPI waitlist 免费 token 是否兑现。
 - **HN/GitHub 窗口扫描取得率为零（如实记录）**: HN Show HN 窗口全量扫描与 GitHub created:>2026-05-25 全部相关关键词扫描未发现任何合格托管中转——命中的均为自托管/BYOK 工具（OpenGem 自托管 Google 账号网关、Millwright Rust 路由器、Phlox-GW 开源、Windows-Copilot-API、key-router、openai-compatible-gateway、new-api fork（中文）、UrunAI 本地 CLI、codex-router 等），Gate 1 或类型不达标。结论：窗口内新发布的合格托管中转集中于商业建站（本批三家）而非社区开源发布。
 - **目录站交叉结果**: OpenBox（created 2026-08-25）relays 类目全部 8 条为中文付费中转站→逐条排除（micuapi/sssaicode/packyapi/omniakey/kapibala/cctq/bytecatcode）；mnfst/awesome-free-llm-apis（data.json 16 家）新条目 Z AI 指向 open.bigmodel.cn（大陆官方）→排除；freellm.net（31 家）全为主流平台；cheahjs/free-llm-api-resources 仓库 GitHub API 返回 None（疑似改名/封禁）跳过。
+
+## Batch 18 Notes (Lane B — Crypto/Web3 LLM Gateways)
+
+- **lane 范围与分工**: batch18 四路并行，本 lane B = x402 协议网关、区块链推理市场、加密支付 LLM 聚合商、去中心化计算网络、链上（Base/Solana/NEAR/Arbitrum）AI 平台、加密 agent 平台捆绑免费 LLM 访问。线索源：awesome-x402 全量目录（1541 行）、github.com/orgs/topics、直接站抓取。
+- **收录 2 solid + 1 edge**: Virtuals EconomyOS（最结构化免费套餐，但免费额度门控在 GitHub 仓库资格）、Claudexia（$1 小额起手，匿名运营）、Clawy AI Gateway（5 次免费 Claude Opus、keyless 零注册、业余规模）。Virtuals 的每周 $200-$2000 免费额度是历史上单次打野发现的最大额度——但入账条件是 GitHub OSS 仓库有 100+ 星。
+- **最硬证据**: Virtuals——live GET compute.virtuals.io/v1/models 返回 64 模型（含全部三大族）；Clawy——真实 keyless x402，llms.txt 白纸黑字"first 5 calls to the paid tiers are free per subscriber (by IP)"。
+- **x402 生态全景记录**: 扫描 awesome-x402 后，大多数 x402 推理网关要么无免费额度（Surplus Intelligence 382 模型全都是 paid-only、CheapestInference 订阅制、x402engine 按次付费、Bankr Bot $0 起步）、要么 Gate 1 不达标（BridgeNode 只有 DeepSeek、BORT Inference 只有 DeepSeek、Zuluworks 只有 Llama）、要么已被黑名单覆盖（venice.ai/inference.net/tx402.ai/near.ai/heurist.ai 等 14 家撞单即丢）。x402 生态当前有效的免费 Claude 路径仅 Clawy 一家，远比最初预期稀少。
+- **ATXP/atxp.chat 待复核**: atxp.ai（新域名）与 atxp.chat（已在黑名单）为同产品——atxp.ai docs 显示 $5 agent credits + LLM gateway 含 Claude/GPT/Gemini/Llama，是强候选；若 atxp.chat 认定已过期，atxp.ai 可单独收录。留待 Batch 19 判定。
+- **未能覆盖**: Reddit 全程 403；所有"免费"/"无卡"/"无 KYC"按官方公示措辞采信；未执行链上钱包连接或 USDC 支付；x402 桥接的实际调用延迟未测。Clawy 的 zh locale 做了检查——父站有 7 语种面向（含 zh alternate），但 x-default 为 EN，按 deRouter Batch 2 先例仍通过；酌情在报告中标注。
+
+## Batch 18 Final Consolidated Summary
+
+- **四路并行总裂变**: A=新发布窗口、B=crypto/Web3、C=区域非主流、D=开发工具/SaaS 免费捆绑。四路合计评估 **约 128 个候选**，去重后收录 **12 个**（6 solid + 6 edge），排除 **100+ 平台**。去重清单 1170→1274（+104）。
+- **本批最强发现**: Virtuals EconomyOS（每周 $200-2000，Claude/GLM/Kimi 全覆盖）、Browserbase（$5 托管 Claude tokens 零加价、VC-backed 低风险）、GreenPT（EU 主权 Kimi+GLM、14 天无卡试用的唯一 API 集成级证据）。
+- **本批最薄环节**: 无一条候选经真实注册验证——所有"无卡"/"免费额度"按官方公示措辞采信；待账后复核清单：Virtuals credits 是否按 GitHub 星自动到账、GreenPT 14 天 trial 是否零摩擦、AIWave 额度到底是 $0.20/$1/$5、ChinaAPI $2 兑换码兑现路径、FastRouter "millions of tokens" 精确值。
+- **约束 1（中文）命中记录**: Tokeness（完整 zh-CN/zh-TW + API 中转站自述）、Daoxe（中文首页）、AIAPI.world+glm5api.com（zh 版）、AI.cc（CN 切换）、MODELOC（默认中文）、8 条 OpenBox 塑料目录站、JarvisClaw（EN/中文 toggle）、Based AI（中文 locale+USDC 402）、除此 Lane C（Regional）亦全面检查各候选站有无 zh 路径 404。
+- **约束 4（主流）执行**: OpenRouter、Vercel、NVIDIA、Cloudflare、Groq、Cerebras、GitHub Models 均不收录但可用作基准比价；Glide 100k+ 公司、Monica 10M+ 用户、MaxAI 10M+ 用户不收录；DigitalOcean Inference 已在 Batch 15 判定不收录但用作基准。
+- **支付零容忍裁决**: 任何"只需 Stripe 但未开 vendor payment-method allowlist"的平台不按通过处理——本批沿用了 Batch 19/20/22 的支付严格标准，所有收录平台仅当公开支付品牌明确不含 WeChat Pay/Alipay/UnionPay 时才升级。
+- **avoid-domains.txt 升级**: 1274 行唯一域名、无重复、无空行，覆盖 main + 4 lanes' discoveries + 全量排除。
 - **Reddit 限制**: Reddit JSON/网页全程 403，AIWave 的 r/huggingface（1uouyeo）与 r/SideProject（1uorgrp/1uqmwlt）推广帖无法一手核验；Product Hunt 具体上线日期经 hunted.space 每日页仅能部分解析（每页 regex 只捕获前 ~7–20 条）。AIWave 窗口判定以 changelog（beta 2026-06-01、网站 2026-06-23）与 RDAP（2026-06-07）为准。
 - **同产品域名变体排查**: ChinaAPI → chinaiapi.com(301)/chinaapi-ru.com/chianapi.com；AIAPI.world → glm5api.com 落地页；Kimi 生态 → kimi-k2.org（官方营销联盟站）/ kimik2ai.com（定价信息站）均非中转，已排除并加入 avoid 清单。
